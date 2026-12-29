@@ -12,6 +12,7 @@
   hr { border: none; border-top: 2px solid #cac4d0; margin: 3rem 0; }
   .date { color: #5f5b66; font-size: .9rem; }
   ul { padding-left: 1.4rem; }
+  a { color: inherit; }
   @media (prefers-color-scheme: dark) {
     body { color: #e6e1e5; background: #1c1b1f; }
     .date { color: #cac4d0; }
@@ -20,13 +21,15 @@
 </head>
 <body>
 
+<p class="date"><a href="#en">English</a> · <a href="#other">简体中文 · 日本語 · 한국어 · Deutsch · Français · Español · Português · Bahasa Indonesia · हिन्दी</a></p>
+
 <h1>「幫助聽」隱私權政策</h1>
-<p class="date">生效日期：2026 年 9 月 24 日</p>
+<p class="date">生效日期：2026 年 12 月 30 日</p>
 
-<p>由 MRJC 開發的「幫助聽」（HearingFriend，下稱「本 App」）是把周圍說話聲即時變成字幕、並可放大到耳機的輔助工具。本 App 的設計原則是：<strong>所有個人資料只留在您的手機裡。</strong>本政策適用於 Android 版與 iPhone 版。</p>
+<p>由 MRJC 開發的「幫助聽」（HearingFriend，下稱「本 App」）是把周圍說話聲即時變成字幕、並可放大到耳機的輔助工具。本 App 的設計原則是：<strong>您的聲音、字幕與紀錄只留在您的手機裡。</strong>本政策適用於 Android 版與 iPhone 版。</p>
 
-<h2>我們不收集任何資料</h2>
-<p>本 App 沒有帳號系統、沒有廣告、沒有分析追蹤工具，不會把您的任何資料傳送給開發者或任何第三方。</p>
+<h2>除非您選擇分享，我們不收集任何資料</h2>
+<p>本 App 沒有帳號系統、沒有廣告、沒有追蹤工具。除非您在 App 裡選擇「分享使用次數」，否則本 App 不收集任何資料。聲音、字幕文字、紀錄內容一律不上傳。選擇分享時會送出什麼，見下方「使用統計」。</p>
 
 <h2>在您手機本機處理的資料</h2>
 <ul>
@@ -40,10 +43,25 @@
 <h2>意見回饋信</h2>
 <p>您在 App 內按「意見回饋」寫信給我們時，信中會先帶入 App 版本、手機型號與系統版本，方便我們了解問題。寄出前您可以刪掉這些內容；我們只用這些資訊回覆您。</p>
 
-<h2>網路只用來下載辨識模型</h2>
+<h2>使用統計（選用，iPhone 版 1.12 起）</h2>
+<p>iPhone 版 1.12 起才有這個功能，1.11 以前的版本什麼都不送。只有在您於 App 裡按「分享」（或在設定打開「分享使用次數」）之後才會送出；在那之前，什麼都不記、不送。</p>
+<p>送出的是使用次數與時間：例如擴音、字幕各用了幾分鐘，紀錄頁打開幾次，改了哪一項設定，收音或下載失敗幾次，耳機的種類，以及 App 版本、國家或地區、語言和一個隨機代號。不含聲音、字幕文字、紀錄內容、常用詞、名字或位置。這個代號對不到您本人；重新安裝，或關掉再打開「分享使用次數」，都會換新的。</p>
+<ul>
+  <li><strong>多久送一次</strong>：按一次「分享」之後會一直送，不是只送一次。每天的數字算成一筆，在您之後打開 App 時送出，一直到您關掉「分享使用次數」為止。沒打開 App 就不送，也不會在背景排程送。</li>
+  <li><strong>字幕和聲音</strong>：一律不會傳出。App 不保存錄音，字幕只留在手機裡。</li>
+  <li><strong>存在哪裡</strong>：Supabase 的資料庫伺服器，位在日本東京。送出時伺服器會像一般連線一樣看到您的 IP 位址，統計資料裡不存 IP。</li>
+  <li><strong>保存多久</strong>：伺服器上最多保存兩年，到期自動刪除。手機上還沒送出的資料，超過 14 天就不再送出，會在打開 App 時刪掉。</li>
+  <li><strong>怎麼關掉</strong>：在 App 的「設定」裡，把「分享使用次數」開關關掉，隨時都可以。關掉後不再送出，手機上還沒送出的資料和隨機代號都會刪除。</li>
+  <li><strong>已經送出的資料</strong>：伺服器上的資料對不到個人，所以我們沒辦法挑出某一個人的資料來刪除；兩年到期會自動刪除。</li>
+  <li><strong>用途</strong>：只用來改進幫助聽，不賣、不給廣告商，也不用來追蹤。</li>
+  <li><strong>App Store 的分類</strong>：隨機代號是「裝置 ID」，使用次數與時間是「產品互動」，收音和下載失敗次數是「其他診斷資料」。三類都不連結到您的身分、不用來追蹤，只用於分析。</li>
+</ul>
+
+<h2>網路的用途</h2>
 <ul>
   <li><strong>App 離線模型</strong>：由本 App 從 Hugging Face 與 GitHub 的公開檔案下載。連線時這些網站會如同一般網頁瀏覽看到您的 IP 位址；本 App 不會在連線中夾帶任何個人資料。</li>
   <li><strong>iPhone 內建辨識</strong>（iPhone 版 1.5 起，iOS 26 以上）：您在 App 裡安裝某個語言時，由 iOS 系統向蘋果下載該語言的語音模型，就像在 iPhone 設定裡加入聽寫語言。這次連線由蘋果依其隱私權政策處理；下載的只有模型，您的聲音與對話內容不會傳出去。</li>
+  <li><strong>使用統計</strong>（選用，iPhone 版 1.12 起）：您選擇分享之後，App 在您打開時送出前幾天的使用次數（每天一筆），一直到您關掉為止；內容見上方「使用統計」。</li>
 </ul>
 <p>模型下載完成後，字幕功能完全不需要網路。</p>
 
@@ -52,7 +70,7 @@
   <li><strong>麥克風</strong>：把說話聲變成字幕、耳機擴音、聲紋設定。</li>
   <li><strong>語音辨識</strong>（iPhone 版）：使用蘋果手機內建的語音辨識時，只在手機內辨識。</li>
   <li><strong>通知</strong>：Android 版用來顯示「聆聽進行中」的狀態通知；iPhone 版只用來告訴您 App 已因太久沒聽到說話聲而自動停止。</li>
-  <li><strong>網路</strong>：僅供下載辨識模型。</li>
+  <li><strong>網路</strong>：下載辨識模型；您選擇分享使用次數時，也用來送出使用統計。</li>
 </ul>
 
 <h2>兒童</h2>
@@ -63,13 +81,14 @@
 
 <hr>
 
+<section id="en" lang="en">
 <h1>HearingFriend — Privacy Policy</h1>
-<p class="date">Effective date: September 24, 2026</p>
+<p class="date">Effective date: December 30, 2026</p>
 
-<p>HearingFriend (“the app”), developed by MRJC, turns nearby speech into live captions and can amplify it to your headphones. The app is built on one principle: <strong>all personal data stays on your phone.</strong> This policy covers both the Android and iPhone versions.</p>
+<p>HearingFriend (“the app”), developed by MRJC, turns nearby speech into live captions and can amplify it to your headphones. The app is built on one principle: <strong>your audio, captions and history stay on your phone.</strong> This policy covers both the Android and iPhone versions.</p>
 
-<h2>We collect nothing</h2>
-<p>The app has no accounts, no ads, and no analytics or tracking. It never sends your data to the developer or to any third party.</p>
+<h2>No data is collected unless you choose to share</h2>
+<p>The app has no accounts, no ads, and no tracking. Unless you choose “Share usage counts” in the app, it collects no data at all. Audio, caption text and history content are never uploaded. What is sent if you choose to share is described under “Usage statistics” below.</p>
 
 <h2>Data processed on your device only</h2>
 <ul>
@@ -83,10 +102,25 @@
 <h2>Feedback emails</h2>
 <p>When you tap “Send feedback” in the app, the email is pre-filled with the app version, your phone model and its system version to help us understand the problem. You can delete these before sending; we use them only to reply to you.</p>
 
-<h2>The network is used only to download recognition models</h2>
+<h2>Usage statistics (optional, iPhone version 1.12 and later)</h2>
+<p>This feature starts with iPhone version 1.12; version 1.11 and earlier send nothing. Data is sent only after you tap “Share” in the app (or turn on “Share usage counts” in Settings). Until then, nothing is recorded or sent.</p>
+<p>The data sent is usage counts and times: for example, how many minutes you used the amplifier and captions, how many times you opened History, which setting you changed, how many times listening or a download failed, the type of headphones, plus the app version, country or region, language, and a random code. It does not include audio, caption text, history content, your words list, names, or location. The code can’t be linked to you; reinstalling the app, or turning “Share usage counts” off and on again, gives you a new one.</p>
+<ul>
+  <li><strong>How often</strong>: after you tap “Share” once, sending continues; it is not a one-time send. Each day’s counts make one record, which is sent the next time you open the app on a later day, until you turn off “Share usage counts”. Nothing is sent if you don’t open the app, and the app doesn’t schedule sends in the background.</li>
+  <li><strong>Captions and audio</strong>: never sent. The app doesn’t keep recordings, and captions stay on your phone.</li>
+  <li><strong>Where it is stored</strong>: a Supabase database server in Tokyo, Japan. As with any connection, the server sees your IP address when data is sent; the IP address is not stored with the statistics.</li>
+  <li><strong>How long it is kept</strong>: up to two years on the server, then deleted automatically. Data on your phone that hasn’t been sent is no longer sent after 14 days, and is deleted the next time you open the app.</li>
+  <li><strong>How to turn it off</strong>: in the app’s Settings, switch off “Share usage counts” at any time. After that nothing more is sent, and the unsent data and the random code on your phone are deleted.</li>
+  <li><strong>Data already sent</strong>: data on the server can’t be linked to any person, so we can’t pick out one person’s data to delete it. It is deleted automatically after two years.</li>
+  <li><strong>Use</strong>: only to improve HearingFriend. It is not sold, not given to advertisers, and not used for tracking.</li>
+  <li><strong>App Store categories</strong>: the random code is “Device ID”, usage counts and times are “Product Interaction”, and listening and download failure counts are “Other Diagnostic Data”. None of them is linked to your identity or used for tracking; they are used only for analytics.</li>
+</ul>
+
+<h2>What the network is used for</h2>
 <ul>
   <li><strong>The app’s offline models</strong>: downloaded by the app from public files on Hugging Face and GitHub. Those sites see your IP address as with any web download; the app attaches no personal data.</li>
   <li><strong>iPhone speech recognition</strong> (iPhone version 1.5 and later, on iOS 26 and later): when you install a language in the app, iOS downloads that language’s speech model from Apple, much like adding a dictation language in iPhone Settings. That connection is handled by Apple under its privacy policy; only the model is downloaded, and your voice and conversations are never sent.</li>
+  <li><strong>Usage statistics</strong> (optional, iPhone version 1.12 and later): after you choose to share, the app sends earlier days’ usage counts (one record per day) when you open it, until you turn it off; see “Usage statistics” above.</li>
 </ul>
 <p>Once models are downloaded, captions work entirely without a connection.</p>
 
@@ -95,7 +129,7 @@
   <li><strong>Microphone</strong>: captions, headphone amplification, and voiceprint setup.</li>
   <li><strong>Speech recognition</strong> (iPhone): on-device only, whenever Apple’s built-in speech recognition is used.</li>
   <li><strong>Notifications</strong>: on Android, the “listening” status notification; on iPhone, only to tell you the app stopped automatically after hearing no speech for a while.</li>
-  <li><strong>Internet</strong>: recognition model downloads only.</li>
+  <li><strong>Internet</strong>: recognition model downloads, and sending usage statistics if you choose to share them.</li>
 </ul>
 
 <h2>Children</h2>
@@ -103,6 +137,191 @@
 
 <h2>Changes &amp; contact</h2>
 <p>Any changes to this policy will be posted on this page. Questions: <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a></p>
+</section>
+
+<hr>
+
+<h1 id="other" lang="en">Usage statistics — other languages</h1>
+
+<section lang="zh-Hans">
+<h2>使用统计（简体中文）</h2>
+<p class="date">生效日期：2026 年 12 月 30 日</p>
+<p>除非你在 App 里选择“分享使用次数”，否则本 App 不收集任何数据。声音、字幕文字、记录内容一律不上传。</p>
+<p>iPhone 版 1.12 起才有这个功能，1.11 及以前的版本什么都不发送。只有在你于 App 里按“分享”（或在设置里打开“分享使用次数”）之后才会发送；在那之前，什么都不记录、不发送。</p>
+<p>发送的是使用次数与时间：例如扩音、字幕各用了几分钟，记录页打开几次，改了哪一项设置，收音或下载失败几次，耳机的种类，以及 App 版本、国家或地区、语言和一个随机代号。不含声音、字幕文字、记录内容、常用词、名字或位置。这个代号对应不到你本人；重新安装，或关闭后再打开“分享使用次数”，都会换新的。</p>
+<ul>
+  <li><strong>多久发送一次</strong>：按一次“分享”之后会一直发送，不是只发送一次。每天的数字算成一笔，在你之后打开 App 时发送，一直到你关闭“分享使用次数”为止。没打开 App 就不发送，也不会在后台排程发送。</li>
+  <li><strong>字幕和声音</strong>：一律不会发送出去。App 不保存录音，字幕只留在手机里。</li>
+  <li><strong>存在哪里</strong>：Supabase 的数据库服务器，位于日本东京。发送时服务器会像一般连接一样看到你的 IP 地址，统计数据里不保存 IP。</li>
+  <li><strong>保存多久</strong>：服务器上最多保存两年，到期自动删除。手机上还没发送的数据，超过 14 天就不再发送，会在打开 App 时删除。</li>
+  <li><strong>怎么关闭</strong>：在 App 的“设置”里，把“分享使用次数”开关关掉，随时都可以。关闭后不再发送，手机上还没发送的数据和随机代号都会删除。</li>
+  <li><strong>已经发送的数据</strong>：服务器上的数据对应不到个人，所以我们没办法挑出某一个人的数据来删除；两年到期会自动删除。</li>
+  <li><strong>用途</strong>：只用来改进帮助听，不出售、不提供给广告商，也不用于跟踪。</li>
+  <li><strong>App Store 的分类</strong>：随机代号是“设备 ID”，使用次数与时间是“产品交互”，收音和下载失败次数是“其他诊断数据”。三类都不关联到你的身份、不用于跟踪，只用于分析。</li>
+</ul>
+</section>
+
+<section lang="ja">
+<h2>利用状況の統計（日本語）</h2>
+<p class="date">発効日：2026年12月30日</p>
+<p>アプリで「利用回数を共有」を選ばない限り、このアプリはデータを一切収集しません。音声、字幕の文字、記録の内容は、どんな場合もアップロードしません。</p>
+<p>この機能は iPhone 版 1.12 からです。1.11 以前のバージョンは何も送りません。アプリで「共有する」を押す（または設定で「利用回数を共有」をオンにする）まで、何も記録せず、何も送りません。</p>
+<p>送るのは利用回数と利用時間です。たとえば、増幅と字幕をそれぞれ何分使ったか、記録画面を何回開いたか、どの設定を変えたか、音声の取り込みやダウンロードが何回失敗したか、イヤホンの種類、それにアプリのバージョン、国または地域、言語、ランダムなコードです。音声、字幕の文字、記録の内容、よく使う言葉、名前、位置情報は含みません。このコードからあなた個人はわかりません。アプリを入れ直すか、「利用回数を共有」をオフにしてからオンにすると、新しいコードになります。</p>
+<ul>
+  <li><strong>送る頻度</strong>：「共有する」を一度押すと、1回だけでなく、その後も送り続けます。1日分の数字を1件にまとめ、次にアプリを開いたときに送ります。「利用回数を共有」をオフにするまで続きます。アプリを開かなければ送らず、バックグラウンドで送る予約もしません。</li>
+  <li><strong>字幕と音声</strong>：どんな場合も送りません。アプリは録音を保存せず、字幕はスマホの中だけに残ります。</li>
+  <li><strong>保存先</strong>：日本・東京にある Supabase のデータベースサーバーです。送信時、サーバーには通常の通信と同じく IP アドレスが見えますが、統計データには IP アドレスを保存しません。</li>
+  <li><strong>保存期間</strong>：サーバーでは最長2年間保存し、期限が来ると自動で削除します。スマホにあるまだ送っていないデータは、14日を過ぎると送らず、次にアプリを開いたときに削除します。</li>
+  <li><strong>オフにする方法</strong>：アプリの「設定」で「利用回数を共有」のスイッチをオフにします。いつでもできます。オフにするとそれ以降は送らず、スマホに残っているまだ送っていないデータとランダムなコードも削除します。</li>
+  <li><strong>送信済みのデータ</strong>：サーバー上のデータは個人とひも付かないため、特定の方のデータだけを選んで削除することはできません。2年たつと自動で削除されます。</li>
+  <li><strong>使い道</strong>：HearingFriend の改善だけに使います。販売したり、広告主に渡したり、追跡に使ったりはしません。</li>
+  <li><strong>App Store での分類</strong>：ランダムなコードは「デバイス ID」、利用回数と利用時間は「製品の操作」、音声の取り込みとダウンロードの失敗回数は「その他の診断データ」です。いずれもあなたの身元とひも付けず、追跡にも使わず、分析だけに使います。</li>
+</ul>
+</section>
+
+<section lang="ko">
+<h2>사용 통계 (한국어)</h2>
+<p class="date">시행일: 2026년 12월 30일</p>
+<p>앱에서 '사용 횟수 공유'를 선택하지 않으면 이 앱은 어떤 데이터도 수집하지 않습니다. 소리, 자막 텍스트, 기록 내용은 어떤 경우에도 업로드하지 않습니다.</p>
+<p>이 기능은 iPhone 버전 1.12부터 있으며, 1.11 이전 버전은 아무것도 보내지 않습니다. 앱에서 '공유'를 누르거나 설정에서 '사용 횟수 공유'를 켜기 전에는 아무것도 기록하거나 보내지 않습니다.</p>
+<p>보내는 것은 사용 횟수와 시간입니다. 예를 들어 소리 키우기와 자막을 각각 몇 분 썼는지, 기록 화면을 몇 번 열었는지, 어떤 설정을 바꿨는지, 소리 받기나 다운로드가 몇 번 실패했는지, 이어폰 종류, 그리고 앱 버전, 국가 또는 지역, 언어, 무작위 코드입니다. 소리, 자막 텍스트, 기록 내용, 내 단어, 이름, 위치는 포함되지 않습니다. 이 코드로는 본인을 알 수 없으며, 앱을 다시 설치하거나 '사용 횟수 공유'를 껐다가 다시 켜면 새 코드로 바뀝니다.</p>
+<ul>
+  <li><strong>보내는 빈도</strong>: '공유'를 한 번 누르면 한 번만 보내는 것이 아니라 계속 보냅니다. 하루치 숫자를 한 건으로 묶어, 다음에 앱을 열 때 보냅니다. '사용 횟수 공유'를 끌 때까지 계속됩니다. 앱을 열지 않으면 보내지 않으며, 백그라운드에서 보내도록 예약하지도 않습니다.</li>
+  <li><strong>자막과 소리</strong>: 어떤 경우에도 보내지 않습니다. 앱은 녹음을 저장하지 않으며, 자막은 휴대폰에만 남습니다.</li>
+  <li><strong>저장 위치</strong>: 일본 도쿄에 있는 Supabase 데이터베이스 서버입니다. 보낼 때 서버는 일반적인 연결과 마찬가지로 IP 주소를 볼 수 있지만, 통계 데이터에는 IP 주소를 저장하지 않습니다.</li>
+  <li><strong>보관 기간</strong>: 서버에는 최대 2년 동안 보관하며, 기간이 지나면 자동으로 삭제됩니다. 휴대폰에 있는 아직 보내지 않은 데이터는 14일이 지나면 보내지 않고, 다음에 앱을 열 때 삭제합니다.</li>
+  <li><strong>끄는 방법</strong>: 앱의 '설정'에서 '사용 횟수 공유' 스위치를 끄면 됩니다. 언제든지 끌 수 있습니다. 끄면 더 이상 보내지 않고, 휴대폰에 남아 있던 아직 보내지 않은 데이터와 무작위 코드도 삭제됩니다.</li>
+  <li><strong>이미 보낸 데이터</strong>: 서버의 데이터는 개인과 연결되지 않기 때문에 특정한 한 사람의 데이터만 골라서 삭제할 수 없습니다. 2년이 지나면 자동으로 삭제됩니다.</li>
+  <li><strong>용도</strong>: HearingFriend를 개선하는 데에만 쓰며, 판매하거나 광고주에게 제공하거나 추적에 사용하지 않습니다.</li>
+  <li><strong>App Store 분류</strong>: 무작위 코드는 '기기 ID', 사용 횟수와 시간은 '제품 상호 작용', 소리 받기와 다운로드 실패 횟수는 '기타 진단 데이터'입니다. 모두 본인의 신원과 연결되지 않고 추적에 사용되지 않으며, 분석에만 쓰입니다.</li>
+</ul>
+</section>
+
+<section lang="de">
+<h2>Nutzungsstatistik (Deutsch)</h2>
+<p class="date">Gültig ab: 30. Dezember 2026</p>
+<p>Solange du in der App nicht „Nutzungszahlen teilen“ wählst, erfasst die App keinerlei Daten. Ton, Untertiteltext und Verlaufsinhalte werden in keinem Fall hochgeladen.</p>
+<p>Diese Funktion gibt es ab der iPhone-Version 1.12; Version 1.11 und älter senden nichts. Daten werden erst gesendet, nachdem du in der App auf „Teilen“ tippst (oder in den Einstellungen „Nutzungszahlen teilen“ einschaltest). Vorher wird nichts erfasst und nichts gesendet.</p>
+<p>Gesendet werden Nutzungszahlen und -zeiten: zum Beispiel, wie viele Minuten Verstärkung und Untertitel genutzt wurden, wie oft der Verlauf geöffnet wurde, welche Einstellung geändert wurde, wie oft die Aufnahme oder ein Download fehlgeschlagen ist, die Art der Kopfhörer sowie die App-Version, das Land oder die Region, die Sprache und einen zufälligen Code. Nicht enthalten sind Ton, Untertiteltext, Verlaufsinhalte, eigene Wörter, Namen oder Standort. Der Code lässt sich nicht dir zuordnen. Bei einer Neuinstallation oder wenn du „Nutzungszahlen teilen“ aus- und wieder einschaltest, wird ein neuer Code erzeugt.</p>
+<ul>
+  <li><strong>Wie oft</strong>: Nachdem du einmal auf „Teilen“ getippt hast, wird weiter gesendet – nicht nur einmal. Die Zahlen eines Tages bilden einen Datensatz, der beim nächsten Öffnen der App gesendet wird, bis du „Nutzungszahlen teilen“ ausschaltest. Öffnest du die App nicht, wird nichts gesendet; im Hintergrund plant die App keine Übertragung.</li>
+  <li><strong>Untertitel und Ton</strong>: werden in keinem Fall gesendet. Die App speichert keine Aufnahmen, und Untertitel bleiben auf deinem Telefon.</li>
+  <li><strong>Speicherort</strong>: ein Datenbankserver von Supabase in Tokio, Japan. Beim Senden sieht der Server wie bei jeder Verbindung deine IP-Adresse; mit den Statistikdaten wird sie nicht gespeichert.</li>
+  <li><strong>Speicherdauer</strong>: auf dem Server höchstens zwei Jahre, danach werden die Daten automatisch gelöscht. Noch nicht gesendete Daten auf dem Telefon werden nach 14 Tagen nicht mehr gesendet und beim nächsten Öffnen der App gelöscht.</li>
+  <li><strong>So schaltest du es aus</strong>: In den Einstellungen der App den Schalter „Nutzungszahlen teilen“ ausschalten – jederzeit. Danach wird nichts mehr gesendet, und noch nicht gesendete Daten sowie der zufällige Code auf dem Telefon werden gelöscht.</li>
+  <li><strong>Bereits gesendete Daten</strong>: Die Daten auf dem Server lassen sich keiner Person zuordnen. Deshalb können wir nicht die Daten einer bestimmten Person heraussuchen und löschen. Sie werden nach zwei Jahren automatisch gelöscht.</li>
+  <li><strong>Zweck</strong>: Die Daten dienen nur dazu, HearingFriend zu verbessern. Sie werden nicht verkauft, nicht an Werbetreibende weitergegeben und nicht zum Tracking verwendet.</li>
+  <li><strong>Kategorien im App Store</strong>: Der zufällige Code ist „Geräte-ID“, Nutzungszahlen und -zeiten sind „Produktinteraktion“, die Anzahl fehlgeschlagener Aufnahmen und Downloads ist „Andere Diagnosedaten“. Keine davon wird mit deiner Identität verknüpft oder zum Tracking verwendet; sie dienen nur der Analyse.</li>
+</ul>
+</section>
+
+<section lang="fr">
+<h2>Statistiques d’utilisation (français)</h2>
+<p class="date">Date d’entrée en vigueur : 30 décembre 2026</p>
+<p>Tant que vous ne choisissez pas « Partager les statistiques d’utilisation » dans l’app, celle-ci ne collecte aucune donnée. Le son, le texte des sous-titres et le contenu de l’historique ne sont jamais envoyés.</p>
+<p>Cette fonction existe à partir de la version iPhone 1.12 ; les versions 1.11 et antérieures n’envoient rien. Les données ne sont envoyées qu’après que vous avez touché « Partager » dans l’app (ou activé « Partager les statistiques d’utilisation » dans les Réglages). Avant cela, rien n’est enregistré ni envoyé.</p>
+<p>Les données envoyées sont des nombres et des durées d’utilisation : par exemple, combien de minutes l’amplification et les sous-titres ont été utilisés, combien de fois l’historique a été ouvert, quel réglage a été modifié, combien de fois la captation du son ou un téléchargement a échoué, le type d’écouteurs, ainsi que la version de l’app, le pays ou la région, la langue et un code aléatoire. Cela ne comprend ni le son, ni le texte des sous-titres, ni le contenu de l’historique, ni vos mots, ni les noms, ni la position. Ce code ne permet pas de vous identifier ; il change si vous réinstallez l’app ou si vous désactivez puis réactivez « Partager les statistiques d’utilisation ».</p>
+<ul>
+  <li><strong>Fréquence</strong> : après avoir touché « Partager » une fois, l’envoi continue ; ce n’est pas un envoi unique. Les chiffres d’une journée forment un enregistrement, envoyé à la prochaine ouverture de l’app, jusqu’à ce que vous désactiviez « Partager les statistiques d’utilisation ». Si vous n’ouvrez pas l’app, rien n’est envoyé, et l’app ne programme aucun envoi en arrière-plan.</li>
+  <li><strong>Sous-titres et son</strong> : jamais envoyés. L’app ne conserve aucun enregistrement, et les sous-titres restent sur votre téléphone.</li>
+  <li><strong>Lieu de stockage</strong> : un serveur de base de données Supabase situé à Tokyo, au Japon. Lors de l’envoi, le serveur voit votre adresse IP, comme pour toute connexion ; elle n’est pas enregistrée avec les statistiques.</li>
+  <li><strong>Durée de conservation</strong> : deux ans au maximum sur le serveur, puis suppression automatique. Les données du téléphone pas encore envoyées ne sont plus envoyées après 14 jours et sont supprimées à la prochaine ouverture de l’app.</li>
+  <li><strong>Comment désactiver</strong> : dans les Réglages de l’app, désactivez l’interrupteur « Partager les statistiques d’utilisation », à tout moment. Ensuite, plus rien n’est envoyé, et les données pas encore envoyées ainsi que le code aléatoire sont supprimés du téléphone.</li>
+  <li><strong>Données déjà envoyées</strong> : les données du serveur ne peuvent être reliées à aucune personne ; nous ne pouvons donc pas retrouver les données d’une personne en particulier pour les supprimer. Elles sont supprimées automatiquement au bout de deux ans.</li>
+  <li><strong>Utilisation</strong> : uniquement pour améliorer HearingFriend. Les données ne sont ni vendues, ni transmises à des annonceurs, ni utilisées pour le suivi.</li>
+  <li><strong>Catégories de l’App Store</strong> : le code aléatoire correspond à « Identifiant de l’appareil », les nombres et durées d’utilisation à « Interactions avec le produit », et les échecs de captation du son ou de téléchargement à « Autres données de diagnostic ». Aucune n’est liée à votre identité ni utilisée pour le suivi ; elles servent uniquement à l’analyse.</li>
+</ul>
+</section>
+
+<section lang="es-ES">
+<h2>Estadísticas de uso (español de España)</h2>
+<p class="date">Fecha de entrada en vigor: 30 de diciembre de 2026</p>
+<p>A menos que elijas «Compartir estadísticas de uso» en la app, la app no recoge ningún dato. El audio, el texto de los subtítulos y el contenido del historial no se suben nunca.</p>
+<p>Esta función existe desde la versión 1.12 para iPhone; la versión 1.11 y las anteriores no envían nada. Los datos solo se envían después de que toques «Compartir» en la app (o actives «Compartir estadísticas de uso» en Ajustes). Hasta entonces, no se registra ni se envía nada.</p>
+<p>Lo que se envía son recuentos y tiempos de uso: por ejemplo, cuántos minutos se usaron la amplificación y los subtítulos, cuántas veces se abrió el historial, qué ajuste se cambió, cuántas veces falló la captación de audio o una descarga, el tipo de auriculares, y además la versión de la app, el país o la región, el idioma y un código aleatorio. No incluye audio, texto de los subtítulos, contenido del historial, tus palabras, nombres ni ubicación. Ese código no permite identificarte y cambia si reinstalas la app o si desactivas y vuelves a activar «Compartir estadísticas de uso».</p>
+<ul>
+  <li><strong>Con qué frecuencia</strong>: después de tocar «Compartir» una vez, el envío continúa; no es un envío único. Los datos de cada día forman un registro, que se envía la próxima vez que abras la app, hasta que desactives «Compartir estadísticas de uso». Si no abres la app, no se envía nada, y la app no programa envíos en segundo plano.</li>
+  <li><strong>Subtítulos y audio</strong>: no se envían nunca. La app no guarda grabaciones y los subtítulos se quedan en tu teléfono.</li>
+  <li><strong>Dónde se guardan</strong>: en un servidor de base de datos de Supabase situado en Tokio (Japón). Al enviarlos, el servidor ve tu dirección IP, como en cualquier conexión; la IP no se guarda con las estadísticas.</li>
+  <li><strong>Cuánto tiempo</strong>: como máximo dos años en el servidor; después se borran automáticamente. Los datos del teléfono que aún no se han enviado dejan de enviarse a los 14 días y se borran la próxima vez que abras la app.</li>
+  <li><strong>Cómo desactivarlo</strong>: en los Ajustes de la app, apaga el interruptor «Compartir estadísticas de uso» cuando quieras. A partir de ese momento no se envía nada más y se borran del teléfono los datos aún no enviados y el código aleatorio.</li>
+  <li><strong>Datos ya enviados</strong>: los datos del servidor no se pueden relacionar con ninguna persona, así que no podemos localizar los de una persona concreta para borrarlos. Se borran automáticamente a los dos años.</li>
+  <li><strong>Uso</strong>: solo para mejorar HearingFriend. No se venden, no se dan a anunciantes y no se usan para rastrear.</li>
+  <li><strong>Categorías del App Store</strong>: el código aleatorio es «ID del dispositivo», los recuentos y tiempos de uso son «Interacción con el producto» y los fallos de captación de audio o de descarga son «Otros datos de diagnóstico». Ninguno se vincula a tu identidad ni se usa para rastrear; solo se usan para análisis.</li>
+</ul>
+</section>
+
+<section lang="es-MX">
+<h2>Estadísticas de uso (español de México)</h2>
+<p class="date">Fecha de entrada en vigor: 30 de diciembre de 2026</p>
+<p>A menos que elijas "Compartir estadísticas de uso" en la app, la app no recopila ningún dato. El audio, el texto de los subtítulos y el contenido del historial nunca se suben.</p>
+<p>Esta función existe a partir de la versión 1.12 para iPhone; la versión 1.11 y las anteriores no envían nada. Los datos solo se envían después de que toques "Compartir" en la app (o actives "Compartir estadísticas de uso" en Ajustes). Mientras tanto, no se registra ni se envía nada.</p>
+<p>Lo que se envía son conteos y tiempos de uso: por ejemplo, cuántos minutos se usaron la amplificación y los subtítulos, cuántas veces se abrió el historial, qué ajuste se cambió, cuántas veces falló la captación de audio o una descarga, el tipo de audífonos, y además la versión de la app, el país o la región, el idioma y un código aleatorio. No incluye audio, texto de los subtítulos, contenido del historial, tus palabras, nombres ni ubicación. Ese código no permite identificarte y cambia si vuelves a instalar la app o si desactivas y vuelves a activar "Compartir estadísticas de uso".</p>
+<ul>
+  <li><strong>Con qué frecuencia</strong>: después de tocar "Compartir" una vez, el envío continúa; no es un envío único. Los datos de cada día forman un registro, que se envía la próxima vez que abras la app, hasta que desactives "Compartir estadísticas de uso". Si no abres la app, no se envía nada, y la app no programa envíos en segundo plano.</li>
+  <li><strong>Subtítulos y audio</strong>: nunca se envían. La app no guarda grabaciones y los subtítulos se quedan en tu teléfono.</li>
+  <li><strong>Dónde se guardan</strong>: en un servidor de base de datos de Supabase ubicado en Tokio, Japón. Al enviarlos, el servidor ve tu dirección IP, como en cualquier conexión; la IP no se guarda con las estadísticas.</li>
+  <li><strong>Cuánto tiempo</strong>: máximo dos años en el servidor; después se borran automáticamente. Los datos del teléfono que todavía no se han enviado ya no se envían después de 14 días y se borran la próxima vez que abras la app.</li>
+  <li><strong>Cómo desactivarlo</strong>: en los Ajustes de la app, apaga el interruptor "Compartir estadísticas de uso" cuando quieras. A partir de ese momento ya no se envía nada y se borran del teléfono los datos que aún no se habían enviado y el código aleatorio.</li>
+  <li><strong>Datos ya enviados</strong>: los datos del servidor no se pueden relacionar con ninguna persona, así que no podemos encontrar los de una persona en particular para borrarlos. Se borran automáticamente a los dos años.</li>
+  <li><strong>Uso</strong>: solo para mejorar HearingFriend. No se venden, no se entregan a anunciantes y no se usan para rastrear.</li>
+  <li><strong>Categorías del App Store</strong>: el código aleatorio es "ID del dispositivo", los conteos y tiempos de uso son "Interacción con el producto" y las fallas de captación de audio o de descarga son "Otros datos de diagnóstico". Ninguno se vincula a tu identidad ni se usa para rastrear; solo se usan para análisis.</li>
+</ul>
+</section>
+
+<section lang="pt-BR">
+<h2>Estatísticas de uso (português do Brasil)</h2>
+<p class="date">Data de vigência: 30 de dezembro de 2026</p>
+<p>A menos que você escolha "Compartilhar estatísticas de uso" no app, o app não coleta nenhum dado. Áudio, texto das legendas e conteúdo do histórico nunca são enviados.</p>
+<p>Esse recurso existe a partir da versão 1.12 para iPhone; a versão 1.11 e as anteriores não enviam nada. Os dados só são enviados depois que você toca em "Compartilhar" no app (ou ativa "Compartilhar estatísticas de uso" nos Ajustes). Antes disso, nada é registrado nem enviado.</p>
+<p>O que é enviado são contagens e tempos de uso: por exemplo, quantos minutos o reforço nos fones e as legendas foram usados, quantas vezes o histórico foi aberto, qual ajuste foi alterado, quantas vezes a captação de som ou um download falhou, o tipo de fone, além da versão do app, do país ou região, do idioma e de um código aleatório. Não inclui áudio, texto das legendas, conteúdo do histórico, suas palavras, nomes nem localização. Esse código não identifica você e muda se você reinstalar o app ou desativar e ativar de novo "Compartilhar estatísticas de uso".</p>
+<ul>
+  <li><strong>Com que frequência</strong>: depois que você toca em "Compartilhar" uma vez, o envio continua; não é um envio único. Os números de cada dia formam um registro, enviado na próxima vez que você abrir o app, até você desativar "Compartilhar estatísticas de uso". Se você não abrir o app, nada é enviado, e o app não agenda envios em segundo plano.</li>
+  <li><strong>Legendas e áudio</strong>: nunca são enviados. O app não guarda gravações, e as legendas ficam só no seu celular.</li>
+  <li><strong>Onde ficam</strong>: em um servidor de banco de dados da Supabase em Tóquio, no Japão. No envio, o servidor vê seu endereço IP, como em qualquer conexão; o IP não é guardado junto com as estatísticas.</li>
+  <li><strong>Por quanto tempo</strong>: no máximo dois anos no servidor; depois disso, são apagados automaticamente. Os dados no celular que ainda não foram enviados deixam de ser enviados após 14 dias e são apagados na próxima vez que você abrir o app.</li>
+  <li><strong>Como desativar</strong>: nos Ajustes do app, desligue a chave "Compartilhar estatísticas de uso" a qualquer momento. Depois disso nada mais é enviado, e os dados ainda não enviados e o código aleatório são apagados do celular.</li>
+  <li><strong>Dados já enviados</strong>: os dados no servidor não podem ser ligados a nenhuma pessoa, por isso não conseguimos encontrar os dados de uma pessoa específica para apagá-los. Eles são apagados automaticamente após dois anos.</li>
+  <li><strong>Uso</strong>: apenas para melhorar o HearingFriend. Não são vendidos, não são entregues a anunciantes e não são usados para rastreamento.</li>
+  <li><strong>Categorias da App Store</strong>: o código aleatório é "ID do dispositivo", as contagens e tempos de uso são "Interação com o produto" e as falhas de captação de som ou de download são "Outros dados de diagnóstico". Nenhum deles é vinculado à sua identidade nem usado para rastreamento; são usados apenas para análise.</li>
+</ul>
+</section>
+
+<section lang="id">
+<h2>Statistik penggunaan (Bahasa Indonesia)</h2>
+<p class="date">Tanggal berlaku: 30 Desember 2026</p>
+<p>Kecuali Anda memilih "Bagikan jumlah penggunaan" di aplikasi, aplikasi tidak mengumpulkan data apa pun. Suara, teks transkrip, dan isi riwayat tidak pernah diunggah.</p>
+<p>Fitur ini ada mulai versi iPhone 1.12; versi 1.11 dan sebelumnya tidak mengirim apa pun. Data baru dikirim setelah Anda mengetuk "Bagikan" di aplikasi (atau menyalakan "Bagikan jumlah penggunaan" di Pengaturan). Sebelum itu, tidak ada yang dicatat atau dikirim.</p>
+<p>Yang dikirim adalah jumlah dan waktu penggunaan: misalnya berapa menit penguat dan teks dipakai, berapa kali riwayat dibuka, pengaturan mana yang diubah, berapa kali perekaman suara atau unduhan gagal, jenis headphone, serta versi aplikasi, negara atau wilayah, bahasa, dan sebuah kode acak. Tidak termasuk suara, teks transkrip, isi riwayat, kata-kata Anda, nama, atau lokasi. Kode ini tidak dapat dikaitkan dengan Anda, dan akan diganti dengan yang baru jika aplikasi dipasang ulang atau "Bagikan jumlah penggunaan" dimatikan lalu dinyalakan lagi.</p>
+<ul>
+  <li><strong>Seberapa sering</strong>: setelah Anda mengetuk "Bagikan" sekali, pengiriman berlanjut; bukan hanya sekali kirim. Angka setiap hari menjadi satu catatan, yang dikirim saat Anda membuka aplikasi berikutnya, sampai Anda mematikan "Bagikan jumlah penggunaan". Jika aplikasi tidak dibuka, tidak ada yang dikirim, dan aplikasi tidak menjadwalkan pengiriman di latar belakang.</li>
+  <li><strong>Teks dan suara</strong>: tidak pernah dikirim. Aplikasi tidak menyimpan rekaman, dan teks hanya tersimpan di ponsel Anda.</li>
+  <li><strong>Disimpan di mana</strong>: di server basis data Supabase yang berada di Tokyo, Jepang. Saat data dikirim, server melihat alamat IP Anda seperti pada koneksi biasa; alamat IP tidak disimpan bersama statistik.</li>
+  <li><strong>Berapa lama</strong>: paling lama dua tahun di server, lalu dihapus otomatis. Data di ponsel yang belum terkirim tidak dikirim lagi setelah 14 hari dan dihapus saat aplikasi dibuka berikutnya.</li>
+  <li><strong>Cara mematikan</strong>: di Pengaturan aplikasi, matikan tombol "Bagikan jumlah penggunaan" kapan saja. Setelah itu tidak ada lagi yang dikirim, dan data yang belum terkirim serta kode acak di ponsel juga dihapus.</li>
+  <li><strong>Data yang sudah terkirim</strong>: data di server tidak dapat dikaitkan dengan siapa pun, jadi kami tidak bisa mencari data milik satu orang tertentu untuk dihapus. Data akan dihapus otomatis setelah dua tahun.</li>
+  <li><strong>Penggunaan</strong>: hanya untuk meningkatkan HearingFriend. Data tidak dijual, tidak diberikan kepada pengiklan, dan tidak dipakai untuk pelacakan.</li>
+  <li><strong>Kategori App Store</strong>: kode acak termasuk "ID Perangkat", jumlah dan waktu penggunaan termasuk "Interaksi Produk", dan jumlah kegagalan perekaman suara atau unduhan termasuk "Data Diagnostik Lainnya". Semuanya tidak dikaitkan dengan identitas Anda dan tidak dipakai untuk pelacakan; hanya dipakai untuk analisis.</li>
+</ul>
+</section>
+
+<section lang="hi">
+<h2>इस्तेमाल के आँकड़े (हिन्दी)</h2>
+<p class="date">लागू होने की तारीख: 30 दिसंबर 2026</p>
+<p>जब तक आप ऐप में "इस्तेमाल की गिनती शेयर करें" नहीं चुनते, ऐप कोई भी डेटा इकट्ठा नहीं करता। आवाज़, कैप्शन का टेक्स्ट और इतिहास की सामग्री कभी अपलोड नहीं होती।</p>
+<p>यह सुविधा iPhone वर्ज़न 1.12 से है; 1.11 और उससे पुराने वर्ज़न कुछ नहीं भेजते। डेटा तभी भेजा जाता है जब आप ऐप में "शेयर करें" दबाते हैं (या सेटिंग में "इस्तेमाल की गिनती शेयर करें" चालू करते हैं)। उससे पहले न कुछ दर्ज होता है, न कुछ भेजा जाता है।</p>
+<p>जो भेजा जाता है, वह इस्तेमाल की गिनती और समय है: जैसे बूस्ट और कैप्शन कितने मिनट इस्तेमाल हुए, इतिहास कितनी बार खोला गया, कौन-सी सेटिंग बदली गई, आवाज़ सुनना या डाउनलोड कितनी बार विफल हुआ, हेडफ़ोन का प्रकार, साथ में ऐप का वर्ज़न, देश या क्षेत्र, भाषा और एक रैंडम कोड। इसमें आवाज़, कैप्शन का टेक्स्ट, इतिहास की सामग्री, आपके शब्द, नाम या लोकेशन शामिल नहीं होते। यह कोड आपसे जोड़ा नहीं जा सकता; ऐप दोबारा इंस्टॉल करने पर, या "इस्तेमाल की गिनती शेयर करें" बंद करके फिर चालू करने पर नया कोड बनता है।</p>
+<ul>
+  <li><strong>कितनी बार</strong>: एक बार "शेयर करें" दबाने के बाद भेजना जारी रहता है; यह सिर्फ़ एक बार भेजना नहीं है। हर दिन की गिनती एक रिकॉर्ड बनती है, जो अगली बार ऐप खोलने पर भेजी जाती है, जब तक आप "इस्तेमाल की गिनती शेयर करें" बंद नहीं करते। ऐप न खोलें तो कुछ नहीं भेजा जाता, और ऐप बैकग्राउंड में भेजने का कोई इंतज़ाम नहीं करता।</li>
+  <li><strong>कैप्शन और आवाज़</strong>: कभी नहीं भेजे जाते। ऐप रिकॉर्डिंग नहीं रखता, और कैप्शन सिर्फ़ आपके फ़ोन पर रहते हैं।</li>
+  <li><strong>कहाँ रखा जाता है</strong>: जापान के टोक्यो में Supabase के डेटाबेस सर्वर पर। भेजते समय सर्वर को, किसी भी कनेक्शन की तरह, आपका IP पता दिखता है; आँकड़ों के साथ IP पता नहीं रखा जाता।</li>
+  <li><strong>कितने समय तक</strong>: सर्वर पर ज़्यादा से ज़्यादा दो साल, फिर अपने आप मिटा दिया जाता है। फ़ोन पर जो डेटा अभी तक नहीं भेजा गया, वह 14 दिन बाद नहीं भेजा जाता और अगली बार ऐप खोलने पर मिटा दिया जाता है।</li>
+  <li><strong>बंद कैसे करें</strong>: ऐप की सेटिंग में "इस्तेमाल की गिनती शेयर करें" का स्विच कभी भी बंद कर दें। बंद करने के बाद कुछ नहीं भेजा जाता, और फ़ोन पर अभी तक न भेजा गया डेटा और रैंडम कोड, दोनों मिटा दिए जाते हैं।</li>
+  <li><strong>पहले से भेजा गया डेटा</strong>: सर्वर का डेटा किसी व्यक्ति से जोड़ा नहीं जा सकता, इसलिए हम किसी एक व्यक्ति का डेटा ढूँढकर नहीं मिटा सकते। दो साल पूरे होने पर यह अपने आप मिट जाता है।</li>
+  <li><strong>इस्तेमाल</strong>: सिर्फ़ HearingFriend को बेहतर बनाने के लिए। इसे बेचा नहीं जाता, विज्ञापन देने वालों को नहीं दिया जाता और ट्रैकिंग के लिए इस्तेमाल नहीं किया जाता।</li>
+  <li><strong>App Store की श्रेणियाँ</strong>: रैंडम कोड "डिवाइस ID" है, इस्तेमाल की गिनती और समय "प्रोडक्ट इंटरैक्शन" है, और आवाज़ सुनने या डाउनलोड के विफल होने की गिनती "अन्य डायग्नोस्टिक डेटा" है। इनमें से कोई भी आपकी पहचान से नहीं जोड़ा जाता और ट्रैकिंग के लिए इस्तेमाल नहीं होता; यह सिर्फ़ विश्लेषण के लिए है।</li>
+</ul>
+</section>
 
 </body>
 </html>
