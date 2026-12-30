@@ -43,13 +43,13 @@
 
 <h2>意見（Android 版 1.4、iPhone 版 1.12 起）</h2>
 <p>在 App 的意見視窗（App 用完後詢問一次，或在「設定」按「提供意見」）裡按「傳送意見」或「喜歡」，才會把那一則送給我們；沒按就什麼都不送。用說的輸入時，聲音在手機上轉成文字，只送出文字，聲音不會上傳。</p>
-<p>送出的內容：您寫的意見（最多 1000 字）、有沒有按「喜歡」、是不是用說的、從哪裡打開視窗，以及 App 版本、Android 或 iPhone、國家或地區、介面語言、辨識語言，和這一則意見自己的隨機代號。不含手機型號、名字、位置、字幕或紀錄內容，也不含使用統計的隨機代號，所以意見和使用統計對不起來。意見裡寫了姓名、電話等個人資料，也會一起送出。</p>
+<p>送出的內容：您寫的意見（最多 1000 字）、有沒有按「喜歡」、是不是用說的、從哪裡打開視窗，以及 App 版本、Android 或 iPhone、國家或地區、介面語言、辨識語言，和這一則意見自己的隨機代號；伺服器另外記下收到的時間。不含手機型號、名字、位置、字幕或紀錄內容，也不含使用統計的隨機代號，所以意見和使用統計對不起來。意見裡寫了姓名、電話等個人資料，也會一起送出。</p>
 <ul>
   <li><strong>存在哪裡</strong>：與使用統計相同的 Supabase 資料庫伺服器，位在日本東京。送出時伺服器會像一般連線一樣看到您的 IP 位址，意見資料裡不存 IP。</li>
   <li><strong>Google 的 AI 改錯字</strong>：伺服器只把意見的文字交給 Google 的 Gemini API，改錯字、同音字和標點。國家或地區不在歐洲經濟區、瑞士、英國時，會先用 Gemini API 的免費額度；依 Google 的條款，免費額度收到的文字可能被 Google 用來改進其產品，也可能經人工審閱。歐洲經濟區、瑞士、英國或國家不明時，只用付費服務，Google 依條款不會拿這些文字來改進產品。</li>
-  <li><strong>寄給開發者</strong>：原文和改過的文字，連同上面的版本、國家等資料，經寄信服務 Resend 寄到開發者的信箱。</li>
+  <li><strong>寄給開發者</strong>：經寄信服務 Resend 寄到開發者的信箱。信裡有您寫的意見、有沒有按「喜歡」、是不是用說的，以及收到的時間、國家或地區、Android 或 iPhone、App 版本、介面語言。AI 改過字時，信裡是改過的文字，另外附上原文。</li>
   <li><strong>保存多久</strong>：伺服器上最多保存兩年，到期自動刪除。</li>
-  <li><strong>想刪掉送過的意見</strong>：意見對不到您本人，我們無法自己找出哪一則是您的。寫信到下方信箱，告訴我們大約什麼時候送的、寫了什麼，找到就刪除。</li>
+  <li><strong>想刪掉送過的意見</strong>：意見對不到您本人，我們無法自己找出哪一則是您的。可以寫信到下方信箱，附上大約的時間和內容，找到就刪除。</li>
   <li><strong>用途</strong>：只用來改進幫助聽，不賣、不給廣告商，也不用來追蹤。</li>
 </ul>
 <p>更早的版本（Android 版 1.3.1、iPhone 版 1.11 以前）的「意見回饋」是打開您的郵件 App 寫信，信中先帶入 App 版本、手機型號與系統版本；寄出前可以刪掉，我們只用來回覆您。</p>
@@ -114,13 +114,13 @@
 
 <h2>Feedback (Android version 1.4 and iPhone version 1.12 and later)</h2>
 <p>A message is sent to us only when you tap “Send feedback” or “I like it” in the app’s feedback window (offered once after you have used the app, or from “Share feedback” in Settings). Nothing is sent otherwise. If you speak your feedback, the audio is turned into text on your phone and only the text is sent; the audio is never uploaded.</p>
-<p>What is sent: your feedback (up to 1,000 characters), whether you tapped “I like it”, whether you spoke it, where the window was opened, plus the app version, Android or iPhone, country or region, app language, recognition language, and a random code for that message alone. It does not include your phone model, name, location, captions or history, nor the usage-statistics code, so feedback can’t be matched with usage statistics. If you write your name, phone number or other personal details in your feedback, they are sent too.</p>
+<p>What is sent: your feedback (up to 1,000 characters), whether you tapped “I like it”, whether you spoke it, where the window was opened, plus the app version, Android or iPhone, country or region, app language, recognition language, and a random code for that message alone; the server also records the time it was received. It does not include your phone model, name, location, captions or history, nor the usage-statistics code, so feedback can’t be matched with usage statistics. If you write your name, phone number or other personal details in your feedback, they are sent too.</p>
 <ul>
   <li><strong>Where it is stored</strong>: the same Supabase database server in Tokyo, Japan, as usage statistics. As with any connection, the server sees your IP address when you send; the IP address is not stored with your feedback.</li>
   <li><strong>Google’s AI corrects typos</strong>: the server sends only the text of your feedback to Google’s Gemini API to fix typos, misheard words and punctuation. Outside the European Economic Area, Switzerland and the United Kingdom, the free quota of the Gemini API is tried first; under Google’s terms, text sent to the free quota may be used by Google to improve its products and may be read by human reviewers. In the European Economic Area, Switzerland, the United Kingdom, or when the country is unknown, only the paid service is used, and under Google’s terms that text is not used to improve its products.</li>
-  <li><strong>Sent to the developer</strong>: the original and corrected text, with the version, country and other details above, are emailed to the developer through the email service Resend.</li>
+  <li><strong>Sent to the developer</strong>: emailed to the developer through the email service Resend. The email contains your feedback, whether you tapped “I like it”, whether you spoke it, and the time it was received, country or region, Android or iPhone, app version and app language. If the AI changed the text, the email shows the corrected text, followed by the original.</li>
   <li><strong>How long it is kept</strong>: up to two years on the server, then deleted automatically.</li>
-  <li><strong>Deleting feedback you sent</strong>: feedback can’t be linked to you, so we can’t find yours on our own. Email us at the address below with roughly when you sent it and what it said, and we will delete it if we find it.</li>
+  <li><strong>Deleting feedback you sent</strong>: feedback can’t be linked to you, so we can’t find yours on our own. You can email the address below with roughly when you sent it and what it said; if we find it, we delete it.</li>
   <li><strong>Use</strong>: only to improve HearingFriend. It is not sold, not given to advertisers, and not used for tracking.</li>
 </ul>
 <p>In earlier versions (Android 1.3.1 and iPhone 1.11 and earlier), “Send feedback” opens your email app, with the app version, phone model and system version pre-filled; you can delete them before sending, and we use them only to reply to you.</p>
@@ -187,12 +187,12 @@
 </ul>
 <h3>意见（Android 版 1.4、iPhone 版 1.12 起）</h3>
 <p>在 App 的意见窗口里按“发送意见”或“喜欢”，才会把这一条发送给我们；没按就什么都不发送。用说的输入时，声音在手机上转成文字，只发送文字，声音不会上传。</p>
-<p>发送的内容：你写的意见（最多 1000 字）、有没有按“喜欢”、是不是用说的、从哪里打开窗口，以及 App 版本、Android 或 iPhone、国家或地区、界面语言、识别语言，和这一条意见自己的随机代号。不含手机型号、名字、位置、字幕或记录内容，也不含使用统计的随机代号。意见里写了姓名、电话等个人信息，也会一起发送。</p>
+<p>发送的内容：你写的意见（最多 1000 字）、有没有按“喜欢”、是不是用说的、从哪里打开窗口，以及 App 版本、Android 或 iPhone、国家或地区、界面语言、识别语言，和这一条意见自己的随机代号；服务器另外记下收到的时间。不含手机型号、名字、位置、字幕或记录内容，也不含使用统计的随机代号。意见里写了姓名、电话等个人信息，也会一起发送。</p>
 <ul>
   <li><strong>存在哪里</strong>：与使用统计相同的 Supabase 数据库服务器，位于日本东京。意见数据里不保存 IP。</li>
   <li><strong>Google 的 AI 改错字</strong>：服务器只把意见的文字交给 Google 的 Gemini API，改正错别字和标点。国家或地区不在欧洲经济区、瑞士、英国时，会先用 Gemini API 的免费额度；按照 Google 的条款，免费额度收到的文字可能被 Google 用来改进其产品，也可能经人工审阅。欧洲经济区、瑞士、英国或国家不明时，只用付费服务，Google 按条款不会用这些文字改进产品。</li>
-  <li><strong>发给开发者</strong>：原文和改过的文字，连同上面的版本、国家等数据，通过邮件服务 Resend 发到开发者的邮箱。</li>
-  <li><strong>保存多久</strong>：服务器上最多保存两年，到期自动删除。想删除发送过的意见，请写信到 <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a>，告诉我们大约什么时候发送、写了什么，找到就删除。</li>
+  <li><strong>发给开发者</strong>：通过邮件服务 Resend 发到开发者的邮箱。邮件里有你写的意见、有没有按“喜欢”、是不是用说的，以及收到的时间、国家或地区、Android 或 iPhone、App 版本、界面语言。AI 改过字时，邮件里是改过的文字，另外附上原文。</li>
+  <li><strong>保存多久</strong>：服务器上最多保存两年，到期自动删除。想删除发送过的意见，可以写信到 <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a>，附上大约的时间和内容，找到就删除。</li>
   <li><strong>用途</strong>：只用来改进帮助听，不出售、不提供给广告商，也不用于跟踪。</li>
 </ul>
 <h3>检查更新与公告（iPhone 版 1.12 起）</h3>
@@ -218,12 +218,12 @@
 </ul>
 <h3>ご意見（Android 版 1.4・iPhone 版 1.12 から）</h3>
 <p>アプリのご意見画面で「意見を送る」または「気に入った」を押したときだけ、その1件を送ります。押さなければ何も送りません。声で入力した場合、音声はスマホの中で文字にして、文字だけを送ります。音声は送りません。</p>
-<p>送る内容：書いたご意見（最大1000文字）、「気に入った」を押したか、声で入力したか、画面をどこから開いたか、それにアプリのバージョン、Android か iPhone か、国または地域、表示言語、認識言語、そのご意見だけのランダムなコードです。機種名、名前、位置情報、字幕や記録の内容、利用状況の統計のコードは含みません。ご意見に名前や電話番号などの個人情報を書いた場合も、そのまま送られます。</p>
+<p>送る内容：書いたご意見（最大1000文字）、「気に入った」を押したか、声で入力したか、画面をどこから開いたか、それにアプリのバージョン、Android か iPhone か、国または地域、表示言語、認識言語、そのご意見だけのランダムなコードです。受け取った日時はサーバーが記録します。機種名、名前、位置情報、字幕や記録の内容、利用状況の統計のコードは含みません。ご意見に名前や電話番号などの個人情報を書いた場合も、そのまま送られます。</p>
 <ul>
   <li><strong>保存先</strong>：利用状況の統計と同じ、日本・東京にある Supabase のデータベースサーバーです。ご意見のデータには IP アドレスを保存しません。</li>
   <li><strong>Google の AI による誤字の修正</strong>：サーバーはご意見の文字だけを Google の Gemini API に渡し、誤字や句読点を直します。欧州経済領域、スイス、英国以外では、まず Gemini API の無料枠を使います。Google の規約により、無料枠に送った文字は Google の製品の改善に使われることがあり、人が確認することもあります。欧州経済領域、スイス、英国、または国がわからない場合は有料サービスだけを使い、規約により製品の改善には使われません。</li>
-  <li><strong>開発者への送付</strong>：元の文と直した文を、上記のバージョンや国などとあわせて、メール配信サービス Resend で開発者のメールアドレスに送ります。</li>
-  <li><strong>保存期間</strong>：サーバーでは最長2年間保存し、期限が来ると自動で削除します。送ったご意見を削除したい場合は、<a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> に、送ったおおよその日時と内容をお知らせください。見つかれば削除します。</li>
+  <li><strong>開発者への送付</strong>：メール配信サービス Resend で開発者のメールアドレスに送ります。メールには、書いたご意見、「気に入った」を押したか、声で入力したか、それに受け取った日時、国または地域、Android か iPhone か、アプリのバージョン、表示言語が入ります。AI が文字を直した場合は、直した文のあとに元の文も入ります。</li>
+  <li><strong>保存期間</strong>：サーバーでは最長2年間保存し、期限が来ると自動で削除します。送ったご意見を削除したい場合は、おおよその日時と内容を書いて <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> にメールを送ることができます。見つかれば削除します。</li>
   <li><strong>使い道</strong>：HearingFriend の改善だけに使います。販売したり、広告主に渡したり、追跡に使ったりはしません。</li>
 </ul>
 <h3>更新とお知らせの確認（iPhone 版 1.12 から）</h3>
@@ -249,12 +249,12 @@
 </ul>
 <h3>의견 (Android 버전 1.4·iPhone 버전 1.12부터)</h3>
 <p>앱의 의견 창에서 '의견 보내기'나 '좋아요'를 눌렀을 때만 그 의견 한 건을 보냅니다. 누르지 않으면 아무것도 보내지 않습니다. 말로 입력하면 소리는 휴대폰에서 글자로 바꾸고 글자만 보내며, 소리는 업로드하지 않습니다.</p>
-<p>보내는 내용: 쓴 의견(최대 1000자), '좋아요'를 눌렀는지, 말로 입력했는지, 창을 어디서 열었는지, 그리고 앱 버전, Android인지 iPhone인지, 국가 또는 지역, 화면 언어, 인식 언어, 그 의견만의 무작위 코드입니다. 기기 모델, 이름, 위치, 자막이나 기록 내용, 사용 통계의 코드는 포함되지 않습니다. 의견에 이름이나 전화번호 같은 개인 정보를 쓰면 그 내용도 함께 보내집니다.</p>
+<p>보내는 내용: 쓴 의견(최대 1000자), '좋아요'를 눌렀는지, 말로 입력했는지, 창을 어디서 열었는지, 그리고 앱 버전, Android인지 iPhone인지, 국가 또는 지역, 화면 언어, 인식 언어, 그 의견만의 무작위 코드입니다. 받은 시각은 서버가 기록합니다. 기기 모델, 이름, 위치, 자막이나 기록 내용, 사용 통계의 코드는 포함되지 않습니다. 의견에 이름이나 전화번호 같은 개인 정보를 쓰면 그 내용도 함께 보내집니다.</p>
 <ul>
   <li><strong>저장 위치</strong>: 사용 통계와 같은 일본 도쿄의 Supabase 데이터베이스 서버입니다. 의견 데이터에는 IP 주소를 저장하지 않습니다.</li>
   <li><strong>Google AI의 오타 수정</strong>: 서버는 의견의 글자만 Google의 Gemini API에 보내 오타와 문장 부호를 고칩니다. 유럽 경제 지역, 스위스, 영국이 아니면 먼저 Gemini API의 무료 할당량을 씁니다. Google 약관에 따라 무료 할당량으로 보낸 글은 Google 제품 개선에 쓰일 수 있고, 사람이 검토할 수도 있습니다. 유럽 경제 지역, 스위스, 영국이거나 국가를 알 수 없으면 유료 서비스만 쓰며, 약관에 따라 제품 개선에 쓰이지 않습니다.</li>
-  <li><strong>개발자에게 전달</strong>: 원문과 고친 글을 위의 버전, 국가 등과 함께 이메일 서비스 Resend로 개발자의 메일 주소에 보냅니다.</li>
-  <li><strong>보관 기간</strong>: 서버에 최대 2년 동안 보관하며, 기간이 지나면 자동으로 삭제됩니다. 보낸 의견을 지우고 싶으면 <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a>으로 대략 언제 보냈고 무엇을 썼는지 알려 주세요. 찾으면 삭제합니다.</li>
+  <li><strong>개발자에게 전달</strong>: 이메일 서비스 Resend로 개발자의 메일 주소에 보냅니다. 메일에는 쓴 의견, '좋아요'를 눌렀는지, 말로 입력했는지, 그리고 받은 시각, 국가 또는 지역, Android인지 iPhone인지, 앱 버전, 화면 언어가 들어갑니다. AI가 글자를 고친 경우에는 고친 글 다음에 원문도 함께 들어갑니다.</li>
+  <li><strong>보관 기간</strong>: 서버에 최대 2년 동안 보관하며, 기간이 지나면 자동으로 삭제됩니다. 보낸 의견을 지우고 싶으면 <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a>으로 대략 언제 보냈고 무엇을 썼는지 적어 메일을 보낼 수 있습니다. 찾으면 삭제합니다.</li>
   <li><strong>용도</strong>: HearingFriend를 개선하는 데에만 쓰며, 판매하거나 광고주에게 제공하거나 추적에 사용하지 않습니다.</li>
 </ul>
 <h3>업데이트와 공지 확인 (iPhone 버전 1.12부터)</h3>
@@ -280,12 +280,12 @@
 </ul>
 <h3>Rückmeldung (ab Android-Version 1.4 und iPhone-Version 1.12)</h3>
 <p>Eine Rückmeldung wird nur gesendet, wenn du im Rückmeldungsfenster der App auf „Rückmeldung senden“ oder „Gefällt mir“ tippst. Sonst wird nichts gesendet. Sprichst du deine Rückmeldung, wird der Ton auf dem Handy in Text umgewandelt und nur der Text gesendet; der Ton wird nie hochgeladen.</p>
-<p>Gesendet werden: deine Rückmeldung (bis zu 1.000 Zeichen), ob du „Gefällt mir“ getippt hast, ob du sie gesprochen hast, wo das Fenster geöffnet wurde, dazu App-Version, Android oder iPhone, Land oder Region, App-Sprache, Erkennungssprache und ein Zufallscode nur für diese eine Rückmeldung. Nicht enthalten sind Gerätemodell, Name, Standort, Untertitel, Verlauf und der Code der Nutzungsstatistik. Stehen Name, Telefonnummer oder andere persönliche Angaben in der Rückmeldung, werden sie mitgesendet.</p>
+<p>Gesendet werden: deine Rückmeldung (bis zu 1.000 Zeichen), ob du „Gefällt mir“ getippt hast, ob du sie gesprochen hast, wo das Fenster geöffnet wurde, dazu App-Version, Android oder iPhone, Land oder Region, App-Sprache, Erkennungssprache und ein Zufallscode nur für diese eine Rückmeldung; der Server speichert außerdem, wann sie angekommen ist. Nicht enthalten sind Gerätemodell, Name, Standort, Untertitel, Verlauf und der Code der Nutzungsstatistik. Stehen Name, Telefonnummer oder andere persönliche Angaben in der Rückmeldung, werden sie mitgesendet.</p>
 <ul>
   <li><strong>Speicherort</strong>: derselbe Supabase-Datenbankserver in Tokio, Japan, wie für die Nutzungsstatistik. Die IP-Adresse wird nicht mit der Rückmeldung gespeichert.</li>
   <li><strong>Tippfehler-Korrektur durch die KI von Google</strong>: Der Server gibt nur den Text an die Gemini API von Google, um Tippfehler und Satzzeichen zu korrigieren. Im Europäischen Wirtschaftsraum, in der Schweiz, im Vereinigten Königreich oder wenn das Land unbekannt ist, wird nur der kostenpflichtige Dienst genutzt; laut den Bedingungen von Google wird der Text dann nicht zur Verbesserung der Produkte von Google verwendet. In anderen Ländern wird zuerst das kostenlose Kontingent genutzt, dessen Texte Google laut seinen Bedingungen zur Verbesserung seiner Produkte verwenden und von Menschen prüfen lassen kann.</li>
-  <li><strong>An den Entwickler</strong>: Originaltext und korrigierter Text werden mit den obigen Angaben über den E-Mail-Dienst Resend an den Entwickler gesendet.</li>
-  <li><strong>Speicherdauer</strong>: höchstens zwei Jahre auf dem Server, danach automatische Löschung. Möchtest du eine gesendete Rückmeldung löschen lassen, schreib an <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a>, ungefähr wann du sie gesendet hast und was darin stand; finden wir sie, löschen wir sie.</li>
+  <li><strong>An den Entwickler</strong>: per E-Mail über den Dienst Resend an den Entwickler. Die E-Mail enthält deine Rückmeldung, ob du „Gefällt mir“ getippt hast, ob du sie gesprochen hast, dazu Empfangszeit, Land oder Region, Android oder iPhone, App-Version und App-Sprache. Hat die KI den Text geändert, steht in der E-Mail der korrigierte Text und darunter das Original.</li>
+  <li><strong>Speicherdauer</strong>: höchstens zwei Jahre auf dem Server, danach automatische Löschung. Möchtest du eine gesendete Rückmeldung löschen lassen, kannst du an <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> schreiben, ungefähr wann du sie gesendet hast und was darin stand; finden wir sie, löschen wir sie.</li>
   <li><strong>Zweck</strong>: nur zur Verbesserung von HearingFriend. Kein Verkauf, keine Weitergabe an Werbetreibende, kein Tracking.</li>
 </ul>
 <h3>Updates und Mitteilungen prüfen (ab iPhone-Version 1.12)</h3>
@@ -311,12 +311,12 @@
 </ul>
 <h3>Avis (à partir de la version Android 1.4 et iPhone 1.12)</h3>
 <p>Un avis n’est envoyé que si vous touchez « Envoyer l’avis » ou « J’aime » dans la fenêtre d’avis de l’app. Sinon, rien n’est envoyé. Si vous dictez votre avis, le son est converti en texte sur le téléphone et seul le texte est envoyé ; le son n’est jamais envoyé.</p>
-<p>Ce qui est envoyé : votre avis (jusqu’à 1 000 caractères), si vous avez touché « J’aime », si vous l’avez dicté, d’où la fenêtre a été ouverte, ainsi que la version de l’app, Android ou iPhone, le pays ou la région, la langue de l’app, la langue de reconnaissance et un code aléatoire propre à cet avis. Ni le modèle du téléphone, ni le nom, ni la position, ni les sous-titres ou l’historique, ni le code des statistiques d’utilisation ne sont inclus. Si votre avis contient votre nom, votre numéro de téléphone ou d’autres données personnelles, ils sont envoyés aussi.</p>
+<p>Ce qui est envoyé : votre avis (jusqu’à 1 000 caractères), si vous avez touché « J’aime », si vous l’avez dicté, d’où la fenêtre a été ouverte, ainsi que la version de l’app, Android ou iPhone, le pays ou la région, la langue de l’app, la langue de reconnaissance et un code aléatoire propre à cet avis ; le serveur enregistre aussi l’heure de réception. Ni le modèle du téléphone, ni le nom, ni la position, ni les sous-titres ou l’historique, ni le code des statistiques d’utilisation ne sont inclus. Si votre avis contient votre nom, votre numéro de téléphone ou d’autres données personnelles, ils sont envoyés aussi.</p>
 <ul>
   <li><strong>Lieu de stockage</strong> : le même serveur de base de données Supabase à Tokyo, au Japon, que pour les statistiques d’utilisation. L’adresse IP n’est pas enregistrée avec l’avis.</li>
   <li><strong>Correction des fautes par l’IA de Google</strong> : le serveur transmet uniquement le texte à l’API Gemini de Google pour corriger les fautes et la ponctuation. Dans l’Espace économique européen, en Suisse, au Royaume-Uni ou si le pays est inconnu, seul le service payant est utilisé ; selon les conditions de Google, le texte n’est alors pas utilisé pour améliorer ses produits. Dans les autres pays, le quota gratuit est essayé d’abord ; selon les conditions de Google, ce texte peut servir à améliorer ses produits et être lu par des personnes.</li>
-  <li><strong>Envoi au développeur</strong> : le texte d’origine et le texte corrigé, avec les informations ci-dessus, sont envoyés par e-mail au développeur via le service Resend.</li>
-  <li><strong>Durée de conservation</strong> : deux ans au maximum sur le serveur, puis suppression automatique. Pour faire supprimer un avis envoyé, écrivez à <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> en indiquant à peu près quand vous l’avez envoyé et ce qu’il disait ; si nous le trouvons, nous le supprimons.</li>
+  <li><strong>Envoi au développeur</strong> : par e-mail au développeur via le service Resend. L’e-mail contient votre avis, si vous avez touché « J’aime », si vous l’avez dicté, ainsi que l’heure de réception, le pays ou la région, Android ou iPhone, la version de l’app et la langue de l’app. Si l’IA a modifié le texte, l’e-mail montre le texte corrigé, suivi du texte d’origine.</li>
+  <li><strong>Durée de conservation</strong> : deux ans au maximum sur le serveur, puis suppression automatique. Pour faire supprimer un avis envoyé, vous pouvez écrire à <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> en indiquant à peu près quand vous l’avez envoyé et ce qu’il disait ; si nous le trouvons, nous le supprimons.</li>
   <li><strong>Usage</strong> : uniquement pour améliorer HearingFriend. Rien n’est vendu, transmis à des annonceurs ni utilisé pour le suivi.</li>
 </ul>
 <h3>Vérification des mises à jour et des annonces (à partir de la version iPhone 1.12)</h3>
@@ -342,12 +342,12 @@
 </ul>
 <h3>Opinión (desde la versión Android 1.4 e iPhone 1.12)</h3>
 <p>Una opinión solo se envía cuando tocas «Enviar opinión» o «Me gusta» en la ventana de opinión de la app. Si no, no se envía nada. Si dictas tu opinión, el audio se convierte en texto en el teléfono y solo se envía el texto; el audio nunca se sube.</p>
-<p>Lo que se envía: tu opinión (hasta 1000 caracteres), si tocaste «Me gusta», si la dictaste, desde dónde se abrió la ventana, además de la versión de la app, Android o iPhone, el país o región, el idioma de la app, el idioma de reconocimiento y un código aleatorio solo para esa opinión. No incluye el modelo del teléfono, nombre, ubicación, subtítulos, historial ni el código de las estadísticas de uso. Si la opinión incluye tu nombre, tu teléfono u otros datos personales, también se envían.</p>
+<p>Lo que se envía: tu opinión (hasta 1000 caracteres), si tocaste «Me gusta», si la dictaste, desde dónde se abrió la ventana, además de la versión de la app, Android o iPhone, el país o región, el idioma de la app, el idioma de reconocimiento y un código aleatorio solo para esa opinión; el servidor también registra la hora en que la recibe. No incluye el modelo del teléfono, nombre, ubicación, subtítulos, historial ni el código de las estadísticas de uso. Si la opinión incluye tu nombre, tu teléfono u otros datos personales, también se envían.</p>
 <ul>
   <li><strong>Dónde se guarda</strong>: en el mismo servidor de base de datos de Supabase en Tokio, Japón, que las estadísticas de uso. La dirección IP no se guarda con la opinión.</li>
   <li><strong>La IA de Google corrige erratas</strong>: el servidor envía solo el texto a la API Gemini de Google para corregir erratas y puntuación. En el Espacio Económico Europeo, Suiza, el Reino Unido o si no se conoce el país, solo se usa el servicio de pago y, según las condiciones de Google, el texto no se usa para mejorar sus productos. En los demás países se prueba primero la cuota gratuita; según las condiciones de Google, ese texto puede usarse para mejorar sus productos y puede ser leído por personas.</li>
-  <li><strong>Envío al desarrollador</strong>: el texto original y el corregido, con los datos anteriores, se envían por correo al desarrollador mediante el servicio Resend.</li>
-  <li><strong>Cuánto tiempo se guarda</strong>: hasta dos años en el servidor; después se borra automáticamente. Para borrar una opinión que enviaste, escribe a <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> indicando más o menos cuándo la enviaste y qué decía; si la encontramos, la borramos.</li>
+  <li><strong>Envío al desarrollador</strong>: por correo al desarrollador mediante el servicio Resend. El correo incluye tu opinión, si tocaste «Me gusta», si la dictaste, y la hora en que se recibió, el país o región, Android o iPhone, la versión de la app y el idioma de la app. Si la IA cambió el texto, el correo muestra el texto corregido y, debajo, el original.</li>
+  <li><strong>Cuánto tiempo se guarda</strong>: hasta dos años en el servidor; después se borra automáticamente. Para borrar una opinión que enviaste, puedes escribir a <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> indicando más o menos cuándo la enviaste y qué decía; si la encontramos, la borramos.</li>
   <li><strong>Uso</strong>: solo para mejorar HearingFriend. No se vende, no se da a anunciantes y no se usa para rastrear.</li>
 </ul>
 <h3>Comprobación de actualizaciones y avisos (desde la versión 1.12 para iPhone)</h3>
@@ -373,12 +373,12 @@
 </ul>
 <h3>Opinión (desde la versión Android 1.4 e iPhone 1.12)</h3>
 <p>Una opinión solo se envía cuando tocas "Enviar opinión" o "Me gusta" en la ventana de opinión de la app. Si no, no se envía nada. Si dictas tu opinión, el audio se convierte en texto en el teléfono y solo se envía el texto; el audio nunca se sube.</p>
-<p>Lo que se envía: tu opinión (hasta 1000 caracteres), si tocaste "Me gusta", si la dictaste, desde dónde se abrió la ventana, además de la versión de la app, Android o iPhone, el país o región, el idioma de la app, el idioma de reconocimiento y un código aleatorio solo para esa opinión. No incluye el modelo del teléfono, nombre, ubicación, subtítulos, historial ni el código de las estadísticas de uso. Si la opinión incluye tu nombre, tu teléfono u otros datos personales, también se envían.</p>
+<p>Lo que se envía: tu opinión (hasta 1000 caracteres), si tocaste "Me gusta", si la dictaste, desde dónde se abrió la ventana, además de la versión de la app, Android o iPhone, el país o región, el idioma de la app, el idioma de reconocimiento y un código aleatorio solo para esa opinión; el servidor también registra la hora en que la recibe. No incluye el modelo del teléfono, nombre, ubicación, subtítulos, historial ni el código de las estadísticas de uso. Si la opinión incluye tu nombre, tu teléfono u otros datos personales, también se envían.</p>
 <ul>
   <li><strong>Dónde se guarda</strong>: en el mismo servidor de base de datos de Supabase en Tokio, Japón, que las estadísticas de uso. La dirección IP no se guarda con la opinión.</li>
   <li><strong>La IA de Google corrige erratas</strong>: el servidor envía solo el texto a la API Gemini de Google para corregir erratas y puntuación. En el Espacio Económico Europeo, Suiza, el Reino Unido o si no se conoce el país, solo se usa el servicio de pago y, según las condiciones de Google, el texto no se usa para mejorar sus productos. En los demás países se prueba primero la cuota gratuita; según las condiciones de Google, ese texto puede usarse para mejorar sus productos y puede ser leído por personas.</li>
-  <li><strong>Envío al desarrollador</strong>: el texto original y el corregido, con los datos anteriores, se envían por correo al desarrollador mediante el servicio Resend.</li>
-  <li><strong>Cuánto tiempo se guarda</strong>: hasta dos años en el servidor; después se borra automáticamente. Para borrar una opinión que enviaste, escribe a <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> indicando más o menos cuándo la enviaste y qué decía; si la encontramos, la borramos.</li>
+  <li><strong>Envío al desarrollador</strong>: por correo al desarrollador mediante el servicio Resend. El correo incluye tu opinión, si tocaste "Me gusta", si la dictaste, y la hora en que se recibió, el país o región, Android o iPhone, la versión de la app y el idioma de la app. Si la IA cambió el texto, el correo muestra el texto corregido y, debajo, el original.</li>
+  <li><strong>Cuánto tiempo se guarda</strong>: hasta dos años en el servidor; después se borra automáticamente. Para borrar una opinión que enviaste, puedes escribir a <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> indicando más o menos cuándo la enviaste y qué decía; si la encontramos, la borramos.</li>
   <li><strong>Uso</strong>: solo para mejorar HearingFriend. No se vende, no se da a anunciantes y no se usa para rastrear.</li>
 </ul>
 <h3>Revisión de actualizaciones y avisos (desde la versión 1.12 para iPhone)</h3>
@@ -404,12 +404,12 @@
 </ul>
 <h3>Opinião (a partir da versão Android 1.4 e iPhone 1.12)</h3>
 <p>Uma opinião só é enviada quando você toca em "Enviar opinião" ou "Gostei" na janela de opinião do app. Caso contrário, nada é enviado. Se você falar sua opinião, o áudio é convertido em texto no celular e só o texto é enviado; o áudio nunca é enviado.</p>
-<p>O que é enviado: sua opinião (até 1.000 caracteres), se você tocou em "Gostei", se falou a opinião, de onde a janela foi aberta, além da versão do app, Android ou iPhone, país ou região, idioma do app, idioma de reconhecimento e um código aleatório só dessa opinião. Não inclui modelo do celular, nome, localização, legendas, histórico nem o código das estatísticas de uso. Se a opinião tiver seu nome, telefone ou outros dados pessoais, eles também são enviados.</p>
+<p>O que é enviado: sua opinião (até 1.000 caracteres), se você tocou em "Gostei", se falou a opinião, de onde a janela foi aberta, além da versão do app, Android ou iPhone, país ou região, idioma do app, idioma de reconhecimento e um código aleatório só dessa opinião; o servidor também registra o horário em que a recebe. Não inclui modelo do celular, nome, localização, legendas, histórico nem o código das estatísticas de uso. Se a opinião tiver seu nome, telefone ou outros dados pessoais, eles também são enviados.</p>
 <ul>
   <li><strong>Onde fica armazenada</strong>: no mesmo servidor de banco de dados Supabase em Tóquio, Japão, das estatísticas de uso. O endereço IP não é guardado com a opinião.</li>
   <li><strong>A IA do Google corrige erros de digitação</strong>: o servidor envia só o texto para a API Gemini do Google corrigir erros e pontuação. No Espaço Econômico Europeu, na Suíça, no Reino Unido ou quando o país é desconhecido, só o serviço pago é usado e, pelos termos do Google, o texto não é usado para melhorar seus produtos. Nos outros países, a cota gratuita é tentada primeiro; pelos termos do Google, esse texto pode ser usado para melhorar seus produtos e lido por pessoas.</li>
-  <li><strong>Envio ao desenvolvedor</strong>: o texto original e o corrigido, com os dados acima, são enviados por e-mail ao desenvolvedor pelo serviço Resend.</li>
-  <li><strong>Por quanto tempo fica guardada</strong>: até dois anos no servidor; depois é apagada automaticamente. Para apagar uma opinião enviada, escreva para <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> dizendo mais ou menos quando a enviou e o que dizia; se a encontrarmos, nós a apagamos.</li>
+  <li><strong>Envio ao desenvolvedor</strong>: por e-mail ao desenvolvedor pelo serviço Resend. O e-mail traz sua opinião, se você tocou em "Gostei", se falou a opinião, além do horário em que foi recebida, país ou região, Android ou iPhone, versão do app e idioma do app. Se a IA mudou o texto, o e-mail mostra o texto corrigido e, abaixo, o original.</li>
+  <li><strong>Por quanto tempo fica guardada</strong>: até dois anos no servidor; depois é apagada automaticamente. Para apagar uma opinião enviada, você pode escrever para <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> dizendo mais ou menos quando a enviou e o que dizia; se a encontrarmos, nós a apagamos.</li>
   <li><strong>Uso</strong>: só para melhorar o HearingFriend. Não é vendida, não é passada a anunciantes e não é usada para rastreamento.</li>
 </ul>
 <h3>Verificação de atualizações e avisos (a partir da versão 1.12 para iPhone)</h3>
@@ -435,12 +435,12 @@
 </ul>
 <h3>Masukan (mulai versi Android 1.4 dan iPhone 1.12)</h3>
 <p>Masukan hanya dikirim saat Anda mengetuk "Kirim masukan" atau "Suka" di jendela masukan aplikasi. Jika tidak, tidak ada yang dikirim. Jika Anda mengucapkan masukan, suara diubah menjadi teks di ponsel dan hanya teksnya yang dikirim; suara tidak pernah diunggah.</p>
-<p>Yang dikirim: masukan Anda (maksimal 1.000 karakter), apakah Anda mengetuk "Suka", apakah masukan diucapkan, dari mana jendela dibuka, serta versi aplikasi, Android atau iPhone, negara atau wilayah, bahasa aplikasi, bahasa pengenalan, dan kode acak khusus untuk masukan itu. Tidak termasuk model ponsel, nama, lokasi, transkrip, riwayat, maupun kode statistik penggunaan. Jika masukan berisi nama, nomor telepon, atau data pribadi lain, semuanya ikut dikirim.</p>
+<p>Yang dikirim: masukan Anda (maksimal 1.000 karakter), apakah Anda mengetuk "Suka", apakah masukan diucapkan, dari mana jendela dibuka, serta versi aplikasi, Android atau iPhone, negara atau wilayah, bahasa aplikasi, bahasa pengenalan, dan kode acak khusus untuk masukan itu; server juga mencatat waktu masukan diterima. Tidak termasuk model ponsel, nama, lokasi, transkrip, riwayat, maupun kode statistik penggunaan. Jika masukan berisi nama, nomor telepon, atau data pribadi lain, semuanya ikut dikirim.</p>
 <ul>
   <li><strong>Tempat penyimpanan</strong>: server basis data Supabase yang sama dengan statistik penggunaan, di Tokyo, Jepang. Alamat IP tidak disimpan bersama masukan.</li>
   <li><strong>AI Google memperbaiki salah ketik</strong>: server hanya mengirim teks masukan ke Gemini API milik Google untuk memperbaiki salah ketik dan tanda baca. Di luar Wilayah Ekonomi Eropa, Swiss, dan Inggris, kuota gratis Gemini API dicoba lebih dulu; menurut ketentuan Google, teks yang dikirim ke kuota gratis dapat digunakan Google untuk meningkatkan produknya dan dapat dibaca oleh peninjau manusia. Di Wilayah Ekonomi Eropa, Swiss, Inggris, atau jika negara tidak diketahui, hanya layanan berbayar yang digunakan dan menurut ketentuan Google teks itu tidak digunakan untuk meningkatkan produknya.</li>
-  <li><strong>Dikirim ke pengembang</strong>: teks asli dan teks yang diperbaiki, beserta data di atas, dikirim lewat email ke pengembang melalui layanan Resend.</li>
-  <li><strong>Lama penyimpanan</strong>: paling lama dua tahun di server, lalu dihapus otomatis. Untuk menghapus masukan yang sudah dikirim, kirim email ke <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> dengan kira-kira kapan dikirim dan apa isinya; jika kami menemukannya, kami akan menghapusnya.</li>
+  <li><strong>Dikirim ke pengembang</strong>: lewat email ke pengembang melalui layanan Resend. Email berisi masukan Anda, apakah Anda mengetuk "Suka", apakah masukan diucapkan, serta waktu diterima, negara atau wilayah, Android atau iPhone, versi aplikasi, dan bahasa aplikasi. Jika AI mengubah teksnya, email berisi teks yang diperbaiki, lalu teks aslinya di bawahnya.</li>
+  <li><strong>Lama penyimpanan</strong>: paling lama dua tahun di server, lalu dihapus otomatis. Untuk menghapus masukan yang sudah dikirim, Anda dapat mengirim email ke <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> berisi kira-kira kapan dikirim dan apa isinya; jika kami menemukannya, kami akan menghapusnya.</li>
   <li><strong>Kegunaan</strong>: hanya untuk meningkatkan HearingFriend. Tidak dijual, tidak diberikan kepada pengiklan, dan tidak digunakan untuk pelacakan.</li>
 </ul>
 <h3>Pemeriksaan pembaruan dan pengumuman (mulai versi iPhone 1.12)</h3>
@@ -466,12 +466,12 @@
 </ul>
 <h3>सुझाव (Android संस्करण 1.4 और iPhone संस्करण 1.12 से)</h3>
 <p>सुझाव तभी भेजा जाता है जब आप ऐप की सुझाव विंडो में "सुझाव भेजें" या "पसंद है" दबाते हैं। वरना कुछ नहीं भेजा जाता। अगर आप सुझाव बोलकर देते हैं, तो आवाज़ फ़ोन पर ही टेक्स्ट में बदली जाती है और सिर्फ़ टेक्स्ट भेजा जाता है; आवाज़ कभी अपलोड नहीं होती।</p>
-<p>क्या भेजा जाता है: आपका सुझाव (ज़्यादा से ज़्यादा 1000 अक्षर), आपने "पसंद है" दबाया या नहीं, बोलकर दिया या नहीं, विंडो कहाँ से खुली, और ऐप का संस्करण, Android या iPhone, देश या क्षेत्र, ऐप की भाषा, पहचान की भाषा, और सिर्फ़ उस सुझाव का एक रैंडम कोड। फ़ोन का मॉडल, नाम, जगह, कैप्शन, इतिहास या इस्तेमाल के आँकड़ों का कोड शामिल नहीं होता। सुझाव में नाम, फ़ोन नंबर या दूसरी निजी जानकारी लिखी हो, तो वह भी साथ में भेजी जाती है।</p>
+<p>क्या भेजा जाता है: आपका सुझाव (ज़्यादा से ज़्यादा 1000 अक्षर), आपने "पसंद है" दबाया या नहीं, बोलकर दिया या नहीं, विंडो कहाँ से खुली, और ऐप का संस्करण, Android या iPhone, देश या क्षेत्र, ऐप की भाषा, पहचान की भाषा, और सिर्फ़ उस सुझाव का एक रैंडम कोड; सर्वर यह भी दर्ज करता है कि सुझाव कब मिला। फ़ोन का मॉडल, नाम, जगह, कैप्शन, इतिहास या इस्तेमाल के आँकड़ों का कोड शामिल नहीं होता। सुझाव में नाम, फ़ोन नंबर या दूसरी निजी जानकारी लिखी हो, तो वह भी साथ में भेजी जाती है।</p>
 <ul>
   <li><strong>कहाँ रखा जाता है</strong>: इस्तेमाल के आँकड़ों वाले उसी Supabase डेटाबेस सर्वर पर, जो टोक्यो, जापान में है। सुझाव के साथ IP पता नहीं रखा जाता।</li>
   <li><strong>Google का AI टाइपिंग ग़लतियाँ ठीक करता है</strong>: सर्वर सिर्फ़ सुझाव का टेक्स्ट Google के Gemini API को भेजता है, ताकि ग़लतियाँ और विराम चिह्न ठीक हों। यूरोपीय आर्थिक क्षेत्र, स्विट्ज़रलैंड और ब्रिटेन के बाहर पहले Gemini API का मुफ़्त कोटा आज़माया जाता है; Google की शर्तों के अनुसार मुफ़्त कोटा में भेजा गया टेक्स्ट Google अपने उत्पाद बेहतर करने में इस्तेमाल कर सकता है और लोग उसे पढ़ सकते हैं। यूरोपीय आर्थिक क्षेत्र, स्विट्ज़रलैंड, ब्रिटेन में या देश पता न होने पर सिर्फ़ पेड सेवा इस्तेमाल होती है, और शर्तों के अनुसार वह टेक्स्ट उत्पाद बेहतर करने में इस्तेमाल नहीं होता।</li>
-  <li><strong>डेवलपर को भेजना</strong>: मूल और ठीक किया गया टेक्स्ट, ऊपर की जानकारी के साथ, ईमेल सेवा Resend से डेवलपर को भेजा जाता है।</li>
-  <li><strong>कितने समय तक</strong>: सर्वर पर ज़्यादा से ज़्यादा दो साल, फिर अपने-आप मिट जाता है। भेजा हुआ सुझाव मिटवाने के लिए <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> पर लिखें कि लगभग कब भेजा था और उसमें क्या लिखा था; मिलने पर हम उसे मिटा देंगे।</li>
+  <li><strong>डेवलपर को भेजना</strong>: ईमेल सेवा Resend से डेवलपर को ईमेल किया जाता है। ईमेल में आपका सुझाव, आपने "पसंद है" दबाया या नहीं, बोलकर दिया या नहीं, और सुझाव मिलने का समय, देश या क्षेत्र, Android या iPhone, ऐप का संस्करण और ऐप की भाषा होती है। अगर AI ने टेक्स्ट बदला है, तो ईमेल में ठीक किया गया टेक्स्ट और उसके नीचे मूल टेक्स्ट होता है।</li>
+  <li><strong>कितने समय तक</strong>: सर्वर पर ज़्यादा से ज़्यादा दो साल, फिर अपने-आप मिट जाता है। भेजा हुआ सुझाव मिटवाने के लिए आप <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> पर लिख सकते हैं कि लगभग कब भेजा था और उसमें क्या लिखा था; मिलने पर हम उसे मिटा देंगे।</li>
   <li><strong>इस्तेमाल</strong>: सिर्फ़ HearingFriend को बेहतर बनाने के लिए। न बेचा जाता है, न विज्ञापन देने वालों को दिया जाता है, न ट्रैकिंग में इस्तेमाल होता है।</li>
 </ul>
 <h3>अपडेट और सूचनाओं की जाँच (iPhone वर्ज़न 1.12 से)</h3>
