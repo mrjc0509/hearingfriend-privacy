@@ -29,7 +29,7 @@
 <p>由 MRJC 開發的「幫助聽」（HearingFriend，下稱「本 App」）是把周圍說話聲即時變成字幕、並可放大到耳機的輔助工具。本 App 的設計原則是：<strong>您的聲音、字幕與紀錄只留在您的手機裡。</strong>本政策適用於 Android 版與 iPhone 版。</p>
 
 <h2>除非您選擇分享，我們不收集任何資料</h2>
-<p>本 App 沒有帳號系統、沒有廣告、沒有追蹤工具。除非您在 App 裡選擇「分享使用次數」，否則本 App 不收集任何資料。聲音、字幕文字、紀錄內容一律不上傳。選擇分享時會送出什麼，見下方「使用統計」。</p>
+<p>本 App 沒有帳號系統、沒有廣告、沒有追蹤工具。除非您在 App 裡選擇「分享使用次數」，或按「傳送意見」「喜歡」送出意見，否則本 App 不收集任何資料。聲音、字幕文字、紀錄內容一律不上傳。送出的是什麼，見下方「意見」與「使用統計」。</p>
 
 <h2>在您手機本機處理的資料</h2>
 <ul>
@@ -40,8 +40,18 @@
 </ul>
 <p>Android 版已停用雲端備份與裝置轉移備份，上述資料不會被備份到 Google 雲端。iPhone 版的上述資料放在 App 自己的儲存空間，並已設定不進入 iCloud 與電腦備份。</p>
 
-<h2>意見回饋信</h2>
-<p>您在 App 內按「意見回饋」寫信給我們時，信中會先帶入 App 版本、手機型號與系統版本，方便我們了解問題。寄出前您可以刪掉這些內容；我們只用這些資訊回覆您。</p>
+<h2>意見（Android 版 1.4、iPhone 版 1.12 起）</h2>
+<p>在 App 的意見視窗（App 用完後詢問一次，或在「設定」按「提供意見」）裡按「傳送意見」或「喜歡」，才會把那一則送給我們；沒按就什麼都不送。用說的輸入時，聲音在手機上轉成文字，只送出文字，聲音不會上傳。</p>
+<p>送出的內容：您寫的意見（最多 1000 字）、有沒有按「喜歡」、是不是用說的、從哪裡打開視窗，以及 App 版本、Android 或 iPhone、國家或地區、介面語言、辨識語言，和這一則意見自己的隨機代號。不含手機型號、名字、位置、字幕或紀錄內容，也不含使用統計的隨機代號，所以意見和使用統計對不起來。請不要在意見裡寫姓名、電話等個人資料；寫了就會跟著送出。</p>
+<ul>
+  <li><strong>存在哪裡</strong>：與使用統計相同的 Supabase 資料庫伺服器，位在日本東京。送出時伺服器會像一般連線一樣看到您的 IP 位址，意見資料裡不存 IP。</li>
+  <li><strong>Google 的 AI 改錯字</strong>：伺服器只把意見的文字交給 Google 的 Gemini API，改錯字、同音字和標點。國家或地區不在歐洲經濟區、瑞士、英國時，會先用 Gemini API 的免費額度；依 Google 的條款，免費額度收到的文字可能被 Google 用來改進其產品，也可能經人工審閱。歐洲經濟區、瑞士、英國或國家不明時，只用付費服務，Google 依條款不會拿這些文字來改進產品。</li>
+  <li><strong>寄給開發者</strong>：原文和改過的文字，連同上面的版本、國家等資料，經寄信服務 Resend 寄到開發者的信箱。</li>
+  <li><strong>保存多久</strong>：伺服器上最多保存兩年，到期自動刪除。</li>
+  <li><strong>想刪掉送過的意見</strong>：意見對不到您本人，我們無法自己找出哪一則是您的。寫信到下方信箱，告訴我們大約什麼時候送的、寫了什麼，找到就刪除。</li>
+  <li><strong>用途</strong>：只用來改進幫助聽，不賣、不給廣告商，也不用來追蹤。</li>
+</ul>
+<p>更早的版本（Android 版 1.3.1、iPhone 版 1.11 以前）的「意見回饋」是打開您的郵件 App 寫信，信中先帶入 App 版本、手機型號與系統版本；寄出前可以刪掉，我們只用來回覆您。</p>
 
 <h2>使用統計（選用，iPhone 版 1.12 起）</h2>
 <p>iPhone 版 1.12 起才有這個功能，1.11 以前的版本什麼都不送。只有在您於 App 裡按「分享」（或在設定打開「分享使用次數」）之後才會送出；在那之前，什麼都不記、不送。</p>
@@ -61,16 +71,17 @@
 <ul>
   <li><strong>App 離線模型</strong>：由本 App 從 Hugging Face 與 GitHub 的公開檔案下載。連線時這些網站會如同一般網頁瀏覽看到您的 IP 位址；本 App 不會在連線中夾帶任何個人資料。</li>
   <li><strong>iPhone 內建辨識</strong>（iPhone 版 1.5 起，iOS 26 以上）：您在 App 裡安裝某個語言時，由 iOS 系統向蘋果下載該語言的語音模型，就像在 iPhone 設定裡加入聽寫語言。這次連線由蘋果依其隱私權政策處理；下載的只有模型，您的聲音與對話內容不會傳出去。</li>
+  <li><strong>意見</strong>（Android 版 1.4、iPhone 版 1.12 起）：您按「傳送意見」或「喜歡」時送出那一則；內容見上方「意見」。</li>
   <li><strong>使用統計</strong>（選用，iPhone 版 1.12 起）：您選擇分享之後，App 在您打開時送出前幾天的使用次數（每天一筆），一直到您關掉為止；內容見上方「使用統計」。</li>
 </ul>
 <p>模型下載完成後，字幕功能完全不需要網路。</p>
 
 <h2>App 權限</h2>
 <ul>
-  <li><strong>麥克風</strong>：把說話聲變成字幕、耳機擴音、聲紋設定。</li>
+  <li><strong>麥克風</strong>：把說話聲變成字幕、耳機擴音、聲紋設定，以及用說的輸入意見。</li>
   <li><strong>語音辨識</strong>（iPhone 版）：使用蘋果手機內建的語音辨識時，只在手機內辨識。</li>
   <li><strong>通知</strong>：Android 版用來顯示「聆聽進行中」的狀態通知；iPhone 版只用來告訴您 App 已因太久沒聽到說話聲而自動停止。</li>
-  <li><strong>網路</strong>：下載辨識模型；您選擇分享使用次數時，也用來送出使用統計。</li>
+  <li><strong>網路</strong>：下載辨識模型、送出您按下傳送的意見；您選擇分享使用次數時，也用來送出使用統計。</li>
 </ul>
 
 <h2>兒童</h2>
@@ -88,7 +99,7 @@
 <p>HearingFriend (“the app”), developed by MRJC, turns nearby speech into live captions and can amplify it to your headphones. The app is built on one principle: <strong>your audio, captions and history stay on your phone.</strong> This policy covers both the Android and iPhone versions.</p>
 
 <h2>No data is collected unless you choose to share</h2>
-<p>The app has no accounts, no ads, and no tracking. Unless you choose “Share usage counts” in the app, it collects no data at all. Audio, caption text and history content are never uploaded. What is sent if you choose to share is described under “Usage statistics” below.</p>
+<p>The app has no accounts, no ads, and no tracking. Unless you choose “Share usage counts” in the app, or send feedback with “Send feedback” or “I like it”, it collects no data at all. Audio, caption text and history content are never uploaded. What is sent is described under “Feedback” and “Usage statistics” below.</p>
 
 <h2>Data processed on your device only</h2>
 <ul>
@@ -99,8 +110,18 @@
 </ul>
 <p>On Android, cloud backup and device-to-device transfer are disabled, so none of the above is backed up to Google servers. On iPhone, the data above is kept in the app’s own storage and excluded from iCloud and computer backups.</p>
 
-<h2>Feedback emails</h2>
-<p>When you tap “Send feedback” in the app, the email is pre-filled with the app version, your phone model and its system version to help us understand the problem. You can delete these before sending; we use them only to reply to you.</p>
+<h2>Feedback (Android version 1.4 and iPhone version 1.12 and later)</h2>
+<p>A message is sent to us only when you tap “Send feedback” or “I like it” in the app’s feedback window (offered once after you have used the app, or from “Share feedback” in Settings). Nothing is sent otherwise. If you speak your feedback, the audio is turned into text on your phone and only the text is sent; the audio is never uploaded.</p>
+<p>What is sent: your feedback (up to 1,000 characters), whether you tapped “I like it”, whether you spoke it, where the window was opened, plus the app version, Android or iPhone, country or region, app language, recognition language, and a random code for that message alone. It does not include your phone model, name, location, captions or history, nor the usage-statistics code, so feedback can’t be matched with usage statistics. Please don’t put your name, phone number or other personal details in your feedback; anything you write is sent.</p>
+<ul>
+  <li><strong>Where it is stored</strong>: the same Supabase database server in Tokyo, Japan, as usage statistics. As with any connection, the server sees your IP address when you send; the IP address is not stored with your feedback.</li>
+  <li><strong>Google’s AI corrects typos</strong>: the server sends only the text of your feedback to Google’s Gemini API to fix typos, misheard words and punctuation. Outside the European Economic Area, Switzerland and the United Kingdom, the free quota of the Gemini API is tried first; under Google’s terms, text sent to the free quota may be used by Google to improve its products and may be read by human reviewers. In the European Economic Area, Switzerland, the United Kingdom, or when the country is unknown, only the paid service is used, and under Google’s terms that text is not used to improve its products.</li>
+  <li><strong>Sent to the developer</strong>: the original and corrected text, with the version, country and other details above, are emailed to the developer through the email service Resend.</li>
+  <li><strong>How long it is kept</strong>: up to two years on the server, then deleted automatically.</li>
+  <li><strong>Deleting feedback you sent</strong>: feedback can’t be linked to you, so we can’t find yours on our own. Email us at the address below with roughly when you sent it and what it said, and we will delete it if we find it.</li>
+  <li><strong>Use</strong>: only to improve HearingFriend. It is not sold, not given to advertisers, and not used for tracking.</li>
+</ul>
+<p>In earlier versions (Android 1.3.1 and iPhone 1.11 and earlier), “Send feedback” opens your email app, with the app version, phone model and system version pre-filled; you can delete them before sending, and we use them only to reply to you.</p>
 
 <h2>Usage statistics (optional, iPhone version 1.12 and later)</h2>
 <p>This feature starts with iPhone version 1.12; version 1.11 and earlier send nothing. Data is sent only after you tap “Share” in the app (or turn on “Share usage counts” in Settings). Until then, nothing is recorded or sent.</p>
@@ -120,16 +141,17 @@
 <ul>
   <li><strong>The app’s offline models</strong>: downloaded by the app from public files on Hugging Face and GitHub. Those sites see your IP address as with any web download; the app attaches no personal data.</li>
   <li><strong>iPhone speech recognition</strong> (iPhone version 1.5 and later, on iOS 26 and later): when you install a language in the app, iOS downloads that language’s speech model from Apple, much like adding a dictation language in iPhone Settings. That connection is handled by Apple under its privacy policy; only the model is downloaded, and your voice and conversations are never sent.</li>
+  <li><strong>Feedback</strong> (Android version 1.4 and iPhone version 1.12 and later): a message is sent when you tap “Send feedback” or “I like it”; see “Feedback” above.</li>
   <li><strong>Usage statistics</strong> (optional, iPhone version 1.12 and later): after you choose to share, the app sends earlier days’ usage counts (one record per day) when you open it, until you turn it off; see “Usage statistics” above.</li>
 </ul>
 <p>Once models are downloaded, captions work entirely without a connection.</p>
 
 <h2>App permissions</h2>
 <ul>
-  <li><strong>Microphone</strong>: captions, headphone amplification, and voiceprint setup.</li>
+  <li><strong>Microphone</strong>: captions, headphone amplification, voiceprint setup, and speaking your feedback.</li>
   <li><strong>Speech recognition</strong> (iPhone): on-device only, whenever Apple’s built-in speech recognition is used.</li>
   <li><strong>Notifications</strong>: on Android, the “listening” status notification; on iPhone, only to tell you the app stopped automatically after hearing no speech for a while.</li>
-  <li><strong>Internet</strong>: recognition model downloads, and sending usage statistics if you choose to share them.</li>
+  <li><strong>Internet</strong>: recognition model downloads, sending feedback when you tap send, and sending usage statistics if you choose to share them.</li>
 </ul>
 
 <h2>Children</h2>
@@ -141,12 +163,12 @@
 
 <hr>
 
-<h1 id="other" lang="en">Usage statistics — other languages</h1>
+<h1 id="other" lang="en">Feedback and usage statistics — other languages</h1>
 
 <section lang="zh-Hans">
 <h2>使用统计（简体中文）</h2>
 <p class="date">生效日期：2026 年 12 月 30 日</p>
-<p>除非你在 App 里选择“分享使用次数”，否则本 App 不收集任何数据。声音、字幕文字、记录内容一律不上传。</p>
+<p>除非你在 App 里选择“分享使用次数”，或按“发送意见”“喜欢”发送意见，否则本 App 不收集任何数据。声音、字幕文字、记录内容一律不上传。</p>
 <p>iPhone 版 1.12 起才有这个功能，1.11 及以前的版本什么都不发送。只有在你于 App 里按“分享”（或在设置里打开“分享使用次数”）之后才会发送；在那之前，什么都不记录、不发送。</p>
 <p>发送的是使用次数与时间：例如扩音、字幕各用了几分钟，记录页打开几次，改了哪一项设置，收音或下载失败几次，耳机的种类，以及 App 版本、国家或地区、语言和一个随机代号。不含声音、字幕文字、记录内容、常用词、名字或位置。这个代号对应不到你本人；重新安装，或关闭后再打开“分享使用次数”，都会换新的。</p>
 <ul>
@@ -159,12 +181,22 @@
   <li><strong>用途</strong>：只用来改进帮助听，不出售、不提供给广告商，也不用于跟踪。</li>
   <li><strong>App Store 的分类</strong>：随机代号是“设备 ID”，使用次数与时间是“产品交互”，收音和下载失败次数是“其他诊断数据”。三类都不关联到你的身份、不用于跟踪，只用于分析。</li>
 </ul>
+<h2>意见（简体中文，Android 版 1.4、iPhone 版 1.12 起）</h2>
+<p>在 App 的意见窗口里按“发送意见”或“喜欢”，才会把这一条发送给我们；没按就什么都不发送。用说的输入时，声音在手机上转成文字，只发送文字，声音不会上传。</p>
+<p>发送的内容：你写的意见（最多 1000 字）、有没有按“喜欢”、是不是用说的、从哪里打开窗口，以及 App 版本、Android 或 iPhone、国家或地区、界面语言、识别语言，和这一条意见自己的随机代号。不含手机型号、名字、位置、字幕或记录内容，也不含使用统计的随机代号。请不要在意见里写姓名、电话等个人信息；写了就会一起发送。</p>
+<ul>
+  <li><strong>存在哪里</strong>：与使用统计相同的 Supabase 数据库服务器，位于日本东京。意见数据里不保存 IP。</li>
+  <li><strong>Google 的 AI 改错字</strong>：服务器只把意见的文字交给 Google 的 Gemini API，改正错别字和标点。国家或地区不在欧洲经济区、瑞士、英国时，会先用 Gemini API 的免费额度；按照 Google 的条款，免费额度收到的文字可能被 Google 用来改进其产品，也可能经人工审阅。欧洲经济区、瑞士、英国或国家不明时，只用付费服务，Google 按条款不会用这些文字改进产品。</li>
+  <li><strong>发给开发者</strong>：原文和改过的文字，连同上面的版本、国家等数据，通过邮件服务 Resend 发到开发者的邮箱。</li>
+  <li><strong>保存多久</strong>：服务器上最多保存两年，到期自动删除。想删除发送过的意见，请写信到 <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a>，告诉我们大约什么时候发送、写了什么，找到就删除。</li>
+  <li><strong>用途</strong>：只用来改进帮助听，不出售、不提供给广告商，也不用于跟踪。</li>
+</ul>
 </section>
 
 <section lang="ja">
 <h2>利用状況の統計（日本語）</h2>
 <p class="date">発効日：2026年12月30日</p>
-<p>アプリで「利用回数を共有」を選ばない限り、このアプリはデータを一切収集しません。音声、字幕の文字、記録の内容は、どんな場合もアップロードしません。</p>
+<p>アプリで「利用回数を共有」を選ぶか、「意見を送る」「気に入った」でご意見を送らない限り、このアプリはデータを一切収集しません。音声、字幕の文字、記録の内容は、どんな場合もアップロードしません。</p>
 <p>この機能は iPhone 版 1.12 からです。1.11 以前のバージョンは何も送りません。アプリで「共有する」を押す（または設定で「利用回数を共有」をオンにする）まで、何も記録せず、何も送りません。</p>
 <p>送るのは利用回数と利用時間です。たとえば、増幅と字幕をそれぞれ何分使ったか、記録画面を何回開いたか、どの設定を変えたか、音声の取り込みやダウンロードが何回失敗したか、イヤホンの種類、それにアプリのバージョン、国または地域、言語、ランダムなコードです。音声、字幕の文字、記録の内容、よく使う言葉、名前、位置情報は含みません。このコードからあなた個人はわかりません。アプリを入れ直すか、「利用回数を共有」をオフにしてからオンにすると、新しいコードになります。</p>
 <ul>
@@ -177,12 +209,22 @@
   <li><strong>使い道</strong>：HearingFriend の改善だけに使います。販売したり、広告主に渡したり、追跡に使ったりはしません。</li>
   <li><strong>App Store での分類</strong>：ランダムなコードは「デバイス ID」、利用回数と利用時間は「製品の操作」、音声の取り込みとダウンロードの失敗回数は「その他の診断データ」です。いずれもあなたの身元とひも付けず、追跡にも使わず、分析だけに使います。</li>
 </ul>
+<h2>ご意見（日本語、Android 版 1.4・iPhone 版 1.12 から）</h2>
+<p>アプリのご意見画面で「意見を送る」または「気に入った」を押したときだけ、その1件を送ります。押さなければ何も送りません。声で入力した場合、音声はスマホの中で文字にして、文字だけを送ります。音声は送りません。</p>
+<p>送る内容：書いたご意見（最大1000文字）、「気に入った」を押したか、声で入力したか、画面をどこから開いたか、それにアプリのバージョン、Android か iPhone か、国または地域、表示言語、認識言語、そのご意見だけのランダムなコードです。機種名、名前、位置情報、字幕や記録の内容、利用状況の統計のコードは含みません。ご意見に名前や電話番号などの個人情報は書かないでください。書いた内容はそのまま送られます。</p>
+<ul>
+  <li><strong>保存先</strong>：利用状況の統計と同じ、日本・東京にある Supabase のデータベースサーバーです。ご意見のデータには IP アドレスを保存しません。</li>
+  <li><strong>Google の AI による誤字の修正</strong>：サーバーはご意見の文字だけを Google の Gemini API に渡し、誤字や句読点を直します。欧州経済領域、スイス、英国以外では、まず Gemini API の無料枠を使います。Google の規約により、無料枠に送った文字は Google の製品の改善に使われることがあり、人が確認することもあります。欧州経済領域、スイス、英国、または国がわからない場合は有料サービスだけを使い、規約により製品の改善には使われません。</li>
+  <li><strong>開発者への送付</strong>：元の文と直した文を、上記のバージョンや国などとあわせて、メール配信サービス Resend で開発者のメールアドレスに送ります。</li>
+  <li><strong>保存期間</strong>：サーバーでは最長2年間保存し、期限が来ると自動で削除します。送ったご意見を削除したい場合は、<a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> に、送ったおおよその日時と内容をお知らせください。見つかれば削除します。</li>
+  <li><strong>使い道</strong>：HearingFriend の改善だけに使います。販売したり、広告主に渡したり、追跡に使ったりはしません。</li>
+</ul>
 </section>
 
 <section lang="ko">
 <h2>사용 통계 (한국어)</h2>
 <p class="date">시행일: 2026년 12월 30일</p>
-<p>앱에서 '사용 횟수 공유'를 선택하지 않으면 이 앱은 어떤 데이터도 수집하지 않습니다. 소리, 자막 텍스트, 기록 내용은 어떤 경우에도 업로드하지 않습니다.</p>
+<p>앱에서 '사용 횟수 공유'를 선택하거나 '의견 보내기', '좋아요'로 의견을 보내지 않으면 이 앱은 어떤 데이터도 수집하지 않습니다. 소리, 자막 텍스트, 기록 내용은 어떤 경우에도 업로드하지 않습니다.</p>
 <p>이 기능은 iPhone 버전 1.12부터 있으며, 1.11 이전 버전은 아무것도 보내지 않습니다. 앱에서 '공유'를 누르거나 설정에서 '사용 횟수 공유'를 켜기 전에는 아무것도 기록하거나 보내지 않습니다.</p>
 <p>보내는 것은 사용 횟수와 시간입니다. 예를 들어 소리 키우기와 자막을 각각 몇 분 썼는지, 기록 화면을 몇 번 열었는지, 어떤 설정을 바꿨는지, 소리 받기나 다운로드가 몇 번 실패했는지, 이어폰 종류, 그리고 앱 버전, 국가 또는 지역, 언어, 무작위 코드입니다. 소리, 자막 텍스트, 기록 내용, 내 단어, 이름, 위치는 포함되지 않습니다. 이 코드로는 본인을 알 수 없으며, 앱을 다시 설치하거나 '사용 횟수 공유'를 껐다가 다시 켜면 새 코드로 바뀝니다.</p>
 <ul>
@@ -195,12 +237,22 @@
   <li><strong>용도</strong>: HearingFriend를 개선하는 데에만 쓰며, 판매하거나 광고주에게 제공하거나 추적에 사용하지 않습니다.</li>
   <li><strong>App Store 분류</strong>: 무작위 코드는 '기기 ID', 사용 횟수와 시간은 '제품 상호 작용', 소리 받기와 다운로드 실패 횟수는 '기타 진단 데이터'입니다. 모두 본인의 신원과 연결되지 않고 추적에 사용되지 않으며, 분석에만 쓰입니다.</li>
 </ul>
+<h2>의견 (한국어, Android 버전 1.4·iPhone 버전 1.12부터)</h2>
+<p>앱의 의견 창에서 '의견 보내기'나 '좋아요'를 눌렀을 때만 그 의견 한 건을 보냅니다. 누르지 않으면 아무것도 보내지 않습니다. 말로 입력하면 소리는 휴대폰에서 글자로 바꾸고 글자만 보내며, 소리는 업로드하지 않습니다.</p>
+<p>보내는 내용: 쓴 의견(최대 1000자), '좋아요'를 눌렀는지, 말로 입력했는지, 창을 어디서 열었는지, 그리고 앱 버전, Android인지 iPhone인지, 국가 또는 지역, 화면 언어, 인식 언어, 그 의견만의 무작위 코드입니다. 기기 모델, 이름, 위치, 자막이나 기록 내용, 사용 통계의 코드는 포함되지 않습니다. 의견에 이름이나 전화번호 같은 개인 정보는 쓰지 마세요. 쓴 내용은 그대로 보내집니다.</p>
+<ul>
+  <li><strong>저장 위치</strong>: 사용 통계와 같은 일본 도쿄의 Supabase 데이터베이스 서버입니다. 의견 데이터에는 IP 주소를 저장하지 않습니다.</li>
+  <li><strong>Google AI의 오타 수정</strong>: 서버는 의견의 글자만 Google의 Gemini API에 보내 오타와 문장 부호를 고칩니다. 유럽 경제 지역, 스위스, 영국이 아니면 먼저 Gemini API의 무료 할당량을 씁니다. Google 약관에 따라 무료 할당량으로 보낸 글은 Google 제품 개선에 쓰일 수 있고, 사람이 검토할 수도 있습니다. 유럽 경제 지역, 스위스, 영국이거나 국가를 알 수 없으면 유료 서비스만 쓰며, 약관에 따라 제품 개선에 쓰이지 않습니다.</li>
+  <li><strong>개발자에게 전달</strong>: 원문과 고친 글을 위의 버전, 국가 등과 함께 이메일 서비스 Resend로 개발자의 메일 주소에 보냅니다.</li>
+  <li><strong>보관 기간</strong>: 서버에 최대 2년 동안 보관하며, 기간이 지나면 자동으로 삭제됩니다. 보낸 의견을 지우고 싶으면 <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a>으로 대략 언제 보냈고 무엇을 썼는지 알려 주세요. 찾으면 삭제합니다.</li>
+  <li><strong>용도</strong>: HearingFriend를 개선하는 데에만 쓰며, 판매하거나 광고주에게 제공하거나 추적에 사용하지 않습니다.</li>
+</ul>
 </section>
 
 <section lang="de">
 <h2>Nutzungsstatistik (Deutsch)</h2>
 <p class="date">Gültig ab: 30. Dezember 2026</p>
-<p>Solange du in der App nicht „Nutzungszahlen teilen“ wählst, erfasst die App keinerlei Daten. Ton, Untertiteltext und Verlaufsinhalte werden in keinem Fall hochgeladen.</p>
+<p>Solange du in der App nicht „Nutzungszahlen teilen“ wählst oder mit „Rückmeldung senden“ bzw. „Gefällt mir“ eine Rückmeldung schickst, erfasst die App keinerlei Daten. Ton, Untertiteltext und Verlaufsinhalte werden in keinem Fall hochgeladen.</p>
 <p>Diese Funktion gibt es ab der iPhone-Version 1.12; Version 1.11 und älter senden nichts. Daten werden erst gesendet, nachdem du in der App auf „Teilen“ tippst (oder in den Einstellungen „Nutzungszahlen teilen“ einschaltest). Vorher wird nichts erfasst und nichts gesendet.</p>
 <p>Gesendet werden Nutzungszahlen und -zeiten: zum Beispiel, wie viele Minuten Verstärkung und Untertitel genutzt wurden, wie oft der Verlauf geöffnet wurde, welche Einstellung geändert wurde, wie oft die Aufnahme oder ein Download fehlgeschlagen ist, die Art der Kopfhörer sowie die App-Version, das Land oder die Region, die Sprache und einen zufälligen Code. Nicht enthalten sind Ton, Untertiteltext, Verlaufsinhalte, eigene Wörter, Namen oder Standort. Der Code lässt sich nicht dir zuordnen. Bei einer Neuinstallation oder wenn du „Nutzungszahlen teilen“ aus- und wieder einschaltest, wird ein neuer Code erzeugt.</p>
 <ul>
@@ -213,12 +265,22 @@
   <li><strong>Zweck</strong>: Die Daten dienen nur dazu, HearingFriend zu verbessern. Sie werden nicht verkauft, nicht an Werbetreibende weitergegeben und nicht zum Tracking verwendet.</li>
   <li><strong>Kategorien im App Store</strong>: Der zufällige Code ist „Geräte-ID“, Nutzungszahlen und -zeiten sind „Produktinteraktion“, die Anzahl fehlgeschlagener Aufnahmen und Downloads ist „Andere Diagnosedaten“. Keine davon wird mit deiner Identität verknüpft oder zum Tracking verwendet; sie dienen nur der Analyse.</li>
 </ul>
+<h2>Rückmeldung (Deutsch, ab Android-Version 1.4 und iPhone-Version 1.12)</h2>
+<p>Eine Rückmeldung wird nur gesendet, wenn du im Rückmeldungsfenster der App auf „Rückmeldung senden“ oder „Gefällt mir“ tippst. Sonst wird nichts gesendet. Sprichst du deine Rückmeldung, wird der Ton auf dem Handy in Text umgewandelt und nur der Text gesendet; der Ton wird nie hochgeladen.</p>
+<p>Gesendet werden: deine Rückmeldung (bis zu 1.000 Zeichen), ob du „Gefällt mir“ getippt hast, ob du sie gesprochen hast, wo das Fenster geöffnet wurde, dazu App-Version, Android oder iPhone, Land oder Region, App-Sprache, Erkennungssprache und ein Zufallscode nur für diese eine Rückmeldung. Nicht enthalten sind Gerätemodell, Name, Standort, Untertitel, Verlauf und der Code der Nutzungsstatistik. Bitte schreib keinen Namen, keine Telefonnummer und keine anderen persönlichen Angaben in die Rückmeldung; alles, was du schreibst, wird gesendet.</p>
+<ul>
+  <li><strong>Speicherort</strong>: derselbe Supabase-Datenbankserver in Tokio, Japan, wie für die Nutzungsstatistik. Die IP-Adresse wird nicht mit der Rückmeldung gespeichert.</li>
+  <li><strong>Tippfehler-Korrektur durch die KI von Google</strong>: Der Server gibt nur den Text an die Gemini API von Google, um Tippfehler und Satzzeichen zu korrigieren. Im Europäischen Wirtschaftsraum, in der Schweiz, im Vereinigten Königreich oder wenn das Land unbekannt ist, wird nur der kostenpflichtige Dienst genutzt; laut den Bedingungen von Google wird der Text dann nicht zur Verbesserung der Produkte von Google verwendet. In anderen Ländern wird zuerst das kostenlose Kontingent genutzt, dessen Texte Google laut seinen Bedingungen zur Verbesserung seiner Produkte verwenden und von Menschen prüfen lassen kann.</li>
+  <li><strong>An den Entwickler</strong>: Originaltext und korrigierter Text werden mit den obigen Angaben über den E-Mail-Dienst Resend an den Entwickler gesendet.</li>
+  <li><strong>Speicherdauer</strong>: höchstens zwei Jahre auf dem Server, danach automatische Löschung. Möchtest du eine gesendete Rückmeldung löschen lassen, schreib an <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a>, ungefähr wann du sie gesendet hast und was darin stand; finden wir sie, löschen wir sie.</li>
+  <li><strong>Zweck</strong>: nur zur Verbesserung von HearingFriend. Kein Verkauf, keine Weitergabe an Werbetreibende, kein Tracking.</li>
+</ul>
 </section>
 
 <section lang="fr">
 <h2>Statistiques d’utilisation (français)</h2>
 <p class="date">Date d’entrée en vigueur : 30 décembre 2026</p>
-<p>Tant que vous ne choisissez pas « Partager les statistiques d’utilisation » dans l’app, celle-ci ne collecte aucune donnée. Le son, le texte des sous-titres et le contenu de l’historique ne sont jamais envoyés.</p>
+<p>Tant que vous ne choisissez pas « Partager les statistiques d’utilisation » dans l’app, ou n’envoyez pas d’avis avec « Envoyer l’avis » ou « J’aime », celle-ci ne collecte aucune donnée. Le son, le texte des sous-titres et le contenu de l’historique ne sont jamais envoyés.</p>
 <p>Cette fonction existe à partir de la version iPhone 1.12 ; les versions 1.11 et antérieures n’envoient rien. Les données ne sont envoyées qu’après que vous avez touché « Partager » dans l’app (ou activé « Partager les statistiques d’utilisation » dans les Réglages). Avant cela, rien n’est enregistré ni envoyé.</p>
 <p>Les données envoyées sont des nombres et des durées d’utilisation : par exemple, combien de minutes l’amplification et les sous-titres ont été utilisés, combien de fois l’historique a été ouvert, quel réglage a été modifié, combien de fois la captation du son ou un téléchargement a échoué, le type d’écouteurs, ainsi que la version de l’app, le pays ou la région, la langue et un code aléatoire. Cela ne comprend ni le son, ni le texte des sous-titres, ni le contenu de l’historique, ni vos mots, ni les noms, ni la position. Ce code ne permet pas de vous identifier ; il change si vous réinstallez l’app ou si vous désactivez puis réactivez « Partager les statistiques d’utilisation ».</p>
 <ul>
@@ -231,12 +293,22 @@
   <li><strong>Utilisation</strong> : uniquement pour améliorer HearingFriend. Les données ne sont ni vendues, ni transmises à des annonceurs, ni utilisées pour le suivi.</li>
   <li><strong>Catégories de l’App Store</strong> : le code aléatoire correspond à « Identifiant de l’appareil », les nombres et durées d’utilisation à « Interactions avec le produit », et les échecs de captation du son ou de téléchargement à « Autres données de diagnostic ». Aucune n’est liée à votre identité ni utilisée pour le suivi ; elles servent uniquement à l’analyse.</li>
 </ul>
+<h2>Avis (français, à partir de la version Android 1.4 et iPhone 1.12)</h2>
+<p>Un avis n’est envoyé que si vous touchez « Envoyer l’avis » ou « J’aime » dans la fenêtre d’avis de l’app. Sinon, rien n’est envoyé. Si vous dictez votre avis, le son est converti en texte sur le téléphone et seul le texte est envoyé ; le son n’est jamais envoyé.</p>
+<p>Ce qui est envoyé : votre avis (jusqu’à 1 000 caractères), si vous avez touché « J’aime », si vous l’avez dicté, d’où la fenêtre a été ouverte, ainsi que la version de l’app, Android ou iPhone, le pays ou la région, la langue de l’app, la langue de reconnaissance et un code aléatoire propre à cet avis. Ni le modèle du téléphone, ni le nom, ni la position, ni les sous-titres ou l’historique, ni le code des statistiques d’utilisation ne sont inclus. N’écrivez pas votre nom, votre numéro de téléphone ou d’autres données personnelles dans votre avis : tout ce que vous écrivez est envoyé.</p>
+<ul>
+  <li><strong>Lieu de stockage</strong> : le même serveur de base de données Supabase à Tokyo, au Japon, que pour les statistiques d’utilisation. L’adresse IP n’est pas enregistrée avec l’avis.</li>
+  <li><strong>Correction des fautes par l’IA de Google</strong> : le serveur transmet uniquement le texte à l’API Gemini de Google pour corriger les fautes et la ponctuation. Dans l’Espace économique européen, en Suisse, au Royaume-Uni ou si le pays est inconnu, seul le service payant est utilisé ; selon les conditions de Google, le texte n’est alors pas utilisé pour améliorer ses produits. Dans les autres pays, le quota gratuit est essayé d’abord ; selon les conditions de Google, ce texte peut servir à améliorer ses produits et être lu par des personnes.</li>
+  <li><strong>Envoi au développeur</strong> : le texte d’origine et le texte corrigé, avec les informations ci-dessus, sont envoyés par e-mail au développeur via le service Resend.</li>
+  <li><strong>Durée de conservation</strong> : deux ans au maximum sur le serveur, puis suppression automatique. Pour faire supprimer un avis envoyé, écrivez à <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> en indiquant à peu près quand vous l’avez envoyé et ce qu’il disait ; si nous le trouvons, nous le supprimons.</li>
+  <li><strong>Usage</strong> : uniquement pour améliorer HearingFriend. Rien n’est vendu, transmis à des annonceurs ni utilisé pour le suivi.</li>
+</ul>
 </section>
 
 <section lang="es-ES">
 <h2>Estadísticas de uso (español de España)</h2>
 <p class="date">Fecha de entrada en vigor: 30 de diciembre de 2026</p>
-<p>A menos que elijas «Compartir estadísticas de uso» en la app, la app no recoge ningún dato. El audio, el texto de los subtítulos y el contenido del historial no se suben nunca.</p>
+<p>A menos que elijas «Compartir estadísticas de uso» en la app, o envíes una opinión con «Enviar opinión» o «Me gusta», la app no recoge ningún dato. El audio, el texto de los subtítulos y el contenido del historial no se suben nunca.</p>
 <p>Esta función existe desde la versión 1.12 para iPhone; la versión 1.11 y las anteriores no envían nada. Los datos solo se envían después de que toques «Compartir» en la app (o actives «Compartir estadísticas de uso» en Ajustes). Hasta entonces, no se registra ni se envía nada.</p>
 <p>Lo que se envía son recuentos y tiempos de uso: por ejemplo, cuántos minutos se usaron la amplificación y los subtítulos, cuántas veces se abrió el historial, qué ajuste se cambió, cuántas veces falló la captación de audio o una descarga, el tipo de auriculares, y además la versión de la app, el país o la región, el idioma y un código aleatorio. No incluye audio, texto de los subtítulos, contenido del historial, tus palabras, nombres ni ubicación. Ese código no permite identificarte y cambia si reinstalas la app o si desactivas y vuelves a activar «Compartir estadísticas de uso».</p>
 <ul>
@@ -249,12 +321,22 @@
   <li><strong>Uso</strong>: solo para mejorar HearingFriend. No se venden, no se dan a anunciantes y no se usan para rastrear.</li>
   <li><strong>Categorías del App Store</strong>: el código aleatorio es «ID del dispositivo», los recuentos y tiempos de uso son «Interacción con el producto» y los fallos de captación de audio o de descarga son «Otros datos de diagnóstico». Ninguno se vincula a tu identidad ni se usa para rastrear; solo se usan para análisis.</li>
 </ul>
+<h2>Opinión (español de España, desde la versión Android 1.4 e iPhone 1.12)</h2>
+<p>Una opinión solo se envía cuando tocas «Enviar opinión» o «Me gusta» en la ventana de opinión de la app. Si no, no se envía nada. Si dictas tu opinión, el audio se convierte en texto en el teléfono y solo se envía el texto; el audio nunca se sube.</p>
+<p>Lo que se envía: tu opinión (hasta 1000 caracteres), si tocaste «Me gusta», si la dictaste, desde dónde se abrió la ventana, además de la versión de la app, Android o iPhone, el país o región, el idioma de la app, el idioma de reconocimiento y un código aleatorio solo para esa opinión. No incluye el modelo del teléfono, nombre, ubicación, subtítulos, historial ni el código de las estadísticas de uso. No escribas tu nombre, teléfono ni otros datos personales en la opinión: todo lo que escribas se envía.</p>
+<ul>
+  <li><strong>Dónde se guarda</strong>: en el mismo servidor de base de datos de Supabase en Tokio, Japón, que las estadísticas de uso. La dirección IP no se guarda con la opinión.</li>
+  <li><strong>La IA de Google corrige erratas</strong>: el servidor envía solo el texto a la API Gemini de Google para corregir erratas y puntuación. En el Espacio Económico Europeo, Suiza, el Reino Unido o si no se conoce el país, solo se usa el servicio de pago y, según las condiciones de Google, el texto no se usa para mejorar sus productos. En los demás países se prueba primero la cuota gratuita; según las condiciones de Google, ese texto puede usarse para mejorar sus productos y puede ser leído por personas.</li>
+  <li><strong>Envío al desarrollador</strong>: el texto original y el corregido, con los datos anteriores, se envían por correo al desarrollador mediante el servicio Resend.</li>
+  <li><strong>Cuánto tiempo se guarda</strong>: hasta dos años en el servidor; después se borra automáticamente. Para borrar una opinión que enviaste, escribe a <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> indicando más o menos cuándo la enviaste y qué decía; si la encontramos, la borramos.</li>
+  <li><strong>Uso</strong>: solo para mejorar HearingFriend. No se vende, no se da a anunciantes y no se usa para rastrear.</li>
+</ul>
 </section>
 
 <section lang="es-MX">
 <h2>Estadísticas de uso (español de México)</h2>
 <p class="date">Fecha de entrada en vigor: 30 de diciembre de 2026</p>
-<p>A menos que elijas "Compartir estadísticas de uso" en la app, la app no recopila ningún dato. El audio, el texto de los subtítulos y el contenido del historial nunca se suben.</p>
+<p>A menos que elijas "Compartir estadísticas de uso" en la app, o envíes una opinión con "Enviar opinión" o "Me gusta", la app no recopila ningún dato. El audio, el texto de los subtítulos y el contenido del historial nunca se suben.</p>
 <p>Esta función existe a partir de la versión 1.12 para iPhone; la versión 1.11 y las anteriores no envían nada. Los datos solo se envían después de que toques "Compartir" en la app (o actives "Compartir estadísticas de uso" en Ajustes). Mientras tanto, no se registra ni se envía nada.</p>
 <p>Lo que se envía son conteos y tiempos de uso: por ejemplo, cuántos minutos se usaron la amplificación y los subtítulos, cuántas veces se abrió el historial, qué ajuste se cambió, cuántas veces falló la captación de audio o una descarga, el tipo de audífonos, y además la versión de la app, el país o la región, el idioma y un código aleatorio. No incluye audio, texto de los subtítulos, contenido del historial, tus palabras, nombres ni ubicación. Ese código no permite identificarte y cambia si vuelves a instalar la app o si desactivas y vuelves a activar "Compartir estadísticas de uso".</p>
 <ul>
@@ -267,12 +349,22 @@
   <li><strong>Uso</strong>: solo para mejorar HearingFriend. No se venden, no se entregan a anunciantes y no se usan para rastrear.</li>
   <li><strong>Categorías del App Store</strong>: el código aleatorio es "ID del dispositivo", los conteos y tiempos de uso son "Interacción con el producto" y las fallas de captación de audio o de descarga son "Otros datos de diagnóstico". Ninguno se vincula a tu identidad ni se usa para rastrear; solo se usan para análisis.</li>
 </ul>
+<h2>Opinión (español de México, desde la versión Android 1.4 e iPhone 1.12)</h2>
+<p>Una opinión solo se envía cuando tocas "Enviar opinión" o "Me gusta" en la ventana de opinión de la app. Si no, no se envía nada. Si dictas tu opinión, el audio se convierte en texto en el teléfono y solo se envía el texto; el audio nunca se sube.</p>
+<p>Lo que se envía: tu opinión (hasta 1000 caracteres), si tocaste "Me gusta", si la dictaste, desde dónde se abrió la ventana, además de la versión de la app, Android o iPhone, el país o región, el idioma de la app, el idioma de reconocimiento y un código aleatorio solo para esa opinión. No incluye el modelo del teléfono, nombre, ubicación, subtítulos, historial ni el código de las estadísticas de uso. No escribas tu nombre, teléfono ni otros datos personales en la opinión: todo lo que escribas se envía.</p>
+<ul>
+  <li><strong>Dónde se guarda</strong>: en el mismo servidor de base de datos de Supabase en Tokio, Japón, que las estadísticas de uso. La dirección IP no se guarda con la opinión.</li>
+  <li><strong>La IA de Google corrige erratas</strong>: el servidor envía solo el texto a la API Gemini de Google para corregir erratas y puntuación. En el Espacio Económico Europeo, Suiza, el Reino Unido o si no se conoce el país, solo se usa el servicio de pago y, según las condiciones de Google, el texto no se usa para mejorar sus productos. En los demás países se prueba primero la cuota gratuita; según las condiciones de Google, ese texto puede usarse para mejorar sus productos y puede ser leído por personas.</li>
+  <li><strong>Envío al desarrollador</strong>: el texto original y el corregido, con los datos anteriores, se envían por correo al desarrollador mediante el servicio Resend.</li>
+  <li><strong>Cuánto tiempo se guarda</strong>: hasta dos años en el servidor; después se borra automáticamente. Para borrar una opinión que enviaste, escribe a <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> indicando más o menos cuándo la enviaste y qué decía; si la encontramos, la borramos.</li>
+  <li><strong>Uso</strong>: solo para mejorar HearingFriend. No se vende, no se da a anunciantes y no se usa para rastrear.</li>
+</ul>
 </section>
 
 <section lang="pt-BR">
 <h2>Estatísticas de uso (português do Brasil)</h2>
 <p class="date">Data de vigência: 30 de dezembro de 2026</p>
-<p>A menos que você escolha "Compartilhar estatísticas de uso" no app, o app não coleta nenhum dado. Áudio, texto das legendas e conteúdo do histórico nunca são enviados.</p>
+<p>A menos que você escolha "Compartilhar estatísticas de uso" no app, ou envie uma opinião com "Enviar opinião" ou "Gostei", o app não coleta nenhum dado. Áudio, texto das legendas e conteúdo do histórico nunca são enviados.</p>
 <p>Esse recurso existe a partir da versão 1.12 para iPhone; a versão 1.11 e as anteriores não enviam nada. Os dados só são enviados depois que você toca em "Compartilhar" no app (ou ativa "Compartilhar estatísticas de uso" nos Ajustes). Antes disso, nada é registrado nem enviado.</p>
 <p>O que é enviado são contagens e tempos de uso: por exemplo, quantos minutos o reforço nos fones e as legendas foram usados, quantas vezes o histórico foi aberto, qual ajuste foi alterado, quantas vezes a captação de som ou um download falhou, o tipo de fone, além da versão do app, do país ou região, do idioma e de um código aleatório. Não inclui áudio, texto das legendas, conteúdo do histórico, suas palavras, nomes nem localização. Esse código não identifica você e muda se você reinstalar o app ou desativar e ativar de novo "Compartilhar estatísticas de uso".</p>
 <ul>
@@ -285,12 +377,22 @@
   <li><strong>Uso</strong>: apenas para melhorar o HearingFriend. Não são vendidos, não são entregues a anunciantes e não são usados para rastreamento.</li>
   <li><strong>Categorias da App Store</strong>: o código aleatório é "ID do dispositivo", as contagens e tempos de uso são "Interação com o produto" e as falhas de captação de som ou de download são "Outros dados de diagnóstico". Nenhum deles é vinculado à sua identidade nem usado para rastreamento; são usados apenas para análise.</li>
 </ul>
+<h2>Opinião (português do Brasil, a partir da versão Android 1.4 e iPhone 1.12)</h2>
+<p>Uma opinião só é enviada quando você toca em "Enviar opinião" ou "Gostei" na janela de opinião do app. Caso contrário, nada é enviado. Se você falar sua opinião, o áudio é convertido em texto no celular e só o texto é enviado; o áudio nunca é enviado.</p>
+<p>O que é enviado: sua opinião (até 1.000 caracteres), se você tocou em "Gostei", se falou a opinião, de onde a janela foi aberta, além da versão do app, Android ou iPhone, país ou região, idioma do app, idioma de reconhecimento e um código aleatório só dessa opinião. Não inclui modelo do celular, nome, localização, legendas, histórico nem o código das estatísticas de uso. Não escreva seu nome, telefone ou outros dados pessoais na opinião: tudo o que você escrever é enviado.</p>
+<ul>
+  <li><strong>Onde fica armazenada</strong>: no mesmo servidor de banco de dados Supabase em Tóquio, Japão, das estatísticas de uso. O endereço IP não é guardado com a opinião.</li>
+  <li><strong>A IA do Google corrige erros de digitação</strong>: o servidor envia só o texto para a API Gemini do Google corrigir erros e pontuação. No Espaço Econômico Europeu, na Suíça, no Reino Unido ou quando o país é desconhecido, só o serviço pago é usado e, pelos termos do Google, o texto não é usado para melhorar seus produtos. Nos outros países, a cota gratuita é tentada primeiro; pelos termos do Google, esse texto pode ser usado para melhorar seus produtos e lido por pessoas.</li>
+  <li><strong>Envio ao desenvolvedor</strong>: o texto original e o corrigido, com os dados acima, são enviados por e-mail ao desenvolvedor pelo serviço Resend.</li>
+  <li><strong>Por quanto tempo fica guardada</strong>: até dois anos no servidor; depois é apagada automaticamente. Para apagar uma opinião enviada, escreva para <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> dizendo mais ou menos quando a enviou e o que dizia; se a encontrarmos, nós a apagamos.</li>
+  <li><strong>Uso</strong>: só para melhorar o HearingFriend. Não é vendida, não é passada a anunciantes e não é usada para rastreamento.</li>
+</ul>
 </section>
 
 <section lang="id">
 <h2>Statistik penggunaan (Bahasa Indonesia)</h2>
 <p class="date">Tanggal berlaku: 30 Desember 2026</p>
-<p>Kecuali Anda memilih "Bagikan jumlah penggunaan" di aplikasi, aplikasi tidak mengumpulkan data apa pun. Suara, teks transkrip, dan isi riwayat tidak pernah diunggah.</p>
+<p>Kecuali Anda memilih "Bagikan jumlah penggunaan" di aplikasi, atau mengirim masukan dengan "Kirim masukan" atau "Suka", aplikasi tidak mengumpulkan data apa pun. Suara, teks transkrip, dan isi riwayat tidak pernah diunggah.</p>
 <p>Fitur ini ada mulai versi iPhone 1.12; versi 1.11 dan sebelumnya tidak mengirim apa pun. Data baru dikirim setelah Anda mengetuk "Bagikan" di aplikasi (atau menyalakan "Bagikan jumlah penggunaan" di Pengaturan). Sebelum itu, tidak ada yang dicatat atau dikirim.</p>
 <p>Yang dikirim adalah jumlah dan waktu penggunaan: misalnya berapa menit penguat dan teks dipakai, berapa kali riwayat dibuka, pengaturan mana yang diubah, berapa kali perekaman suara atau unduhan gagal, jenis headphone, serta versi aplikasi, negara atau wilayah, bahasa, dan sebuah kode acak. Tidak termasuk suara, teks transkrip, isi riwayat, kata-kata Anda, nama, atau lokasi. Kode ini tidak dapat dikaitkan dengan Anda, dan akan diganti dengan yang baru jika aplikasi dipasang ulang atau "Bagikan jumlah penggunaan" dimatikan lalu dinyalakan lagi.</p>
 <ul>
@@ -303,12 +405,22 @@
   <li><strong>Penggunaan</strong>: hanya untuk meningkatkan HearingFriend. Data tidak dijual, tidak diberikan kepada pengiklan, dan tidak dipakai untuk pelacakan.</li>
   <li><strong>Kategori App Store</strong>: kode acak termasuk "ID Perangkat", jumlah dan waktu penggunaan termasuk "Interaksi Produk", dan jumlah kegagalan perekaman suara atau unduhan termasuk "Data Diagnostik Lainnya". Semuanya tidak dikaitkan dengan identitas Anda dan tidak dipakai untuk pelacakan; hanya dipakai untuk analisis.</li>
 </ul>
+<h2>Masukan (Bahasa Indonesia, mulai versi Android 1.4 dan iPhone 1.12)</h2>
+<p>Masukan hanya dikirim saat Anda mengetuk "Kirim masukan" atau "Suka" di jendela masukan aplikasi. Jika tidak, tidak ada yang dikirim. Jika Anda mengucapkan masukan, suara diubah menjadi teks di ponsel dan hanya teksnya yang dikirim; suara tidak pernah diunggah.</p>
+<p>Yang dikirim: masukan Anda (maksimal 1.000 karakter), apakah Anda mengetuk "Suka", apakah masukan diucapkan, dari mana jendela dibuka, serta versi aplikasi, Android atau iPhone, negara atau wilayah, bahasa aplikasi, bahasa pengenalan, dan kode acak khusus untuk masukan itu. Tidak termasuk model ponsel, nama, lokasi, transkrip, riwayat, maupun kode statistik penggunaan. Jangan menulis nama, nomor telepon, atau data pribadi lain di masukan; semua yang Anda tulis akan dikirim.</p>
+<ul>
+  <li><strong>Tempat penyimpanan</strong>: server basis data Supabase yang sama dengan statistik penggunaan, di Tokyo, Jepang. Alamat IP tidak disimpan bersama masukan.</li>
+  <li><strong>AI Google memperbaiki salah ketik</strong>: server hanya mengirim teks masukan ke Gemini API milik Google untuk memperbaiki salah ketik dan tanda baca. Di luar Wilayah Ekonomi Eropa, Swiss, dan Inggris, kuota gratis Gemini API dicoba lebih dulu; menurut ketentuan Google, teks yang dikirim ke kuota gratis dapat digunakan Google untuk meningkatkan produknya dan dapat dibaca oleh peninjau manusia. Di Wilayah Ekonomi Eropa, Swiss, Inggris, atau jika negara tidak diketahui, hanya layanan berbayar yang digunakan dan menurut ketentuan Google teks itu tidak digunakan untuk meningkatkan produknya.</li>
+  <li><strong>Dikirim ke pengembang</strong>: teks asli dan teks yang diperbaiki, beserta data di atas, dikirim lewat email ke pengembang melalui layanan Resend.</li>
+  <li><strong>Lama penyimpanan</strong>: paling lama dua tahun di server, lalu dihapus otomatis. Untuk menghapus masukan yang sudah dikirim, kirim email ke <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> dengan kira-kira kapan dikirim dan apa isinya; jika kami menemukannya, kami akan menghapusnya.</li>
+  <li><strong>Kegunaan</strong>: hanya untuk meningkatkan HearingFriend. Tidak dijual, tidak diberikan kepada pengiklan, dan tidak digunakan untuk pelacakan.</li>
+</ul>
 </section>
 
 <section lang="hi">
 <h2>इस्तेमाल के आँकड़े (हिन्दी)</h2>
 <p class="date">लागू होने की तारीख: 30 दिसंबर 2026</p>
-<p>जब तक आप ऐप में "इस्तेमाल की गिनती शेयर करें" नहीं चुनते, ऐप कोई भी डेटा इकट्ठा नहीं करता। आवाज़, कैप्शन का टेक्स्ट और इतिहास की सामग्री कभी अपलोड नहीं होती।</p>
+<p>जब तक आप ऐप में "इस्तेमाल की गिनती शेयर करें" नहीं चुनते, या "सुझाव भेजें" या "पसंद है" से सुझाव नहीं भेजते, ऐप कोई भी डेटा इकट्ठा नहीं करता। आवाज़, कैप्शन का टेक्स्ट और इतिहास की सामग्री कभी अपलोड नहीं होती।</p>
 <p>यह सुविधा iPhone वर्ज़न 1.12 से है; 1.11 और उससे पुराने वर्ज़न कुछ नहीं भेजते। डेटा तभी भेजा जाता है जब आप ऐप में "शेयर करें" दबाते हैं (या सेटिंग में "इस्तेमाल की गिनती शेयर करें" चालू करते हैं)। उससे पहले न कुछ दर्ज होता है, न कुछ भेजा जाता है।</p>
 <p>जो भेजा जाता है, वह इस्तेमाल की गिनती और समय है: जैसे बूस्ट और कैप्शन कितने मिनट इस्तेमाल हुए, इतिहास कितनी बार खोला गया, कौन-सी सेटिंग बदली गई, आवाज़ सुनना या डाउनलोड कितनी बार विफल हुआ, हेडफ़ोन का प्रकार, साथ में ऐप का वर्ज़न, देश या क्षेत्र, भाषा और एक रैंडम कोड। इसमें आवाज़, कैप्शन का टेक्स्ट, इतिहास की सामग्री, आपके शब्द, नाम या लोकेशन शामिल नहीं होते। यह कोड आपसे जोड़ा नहीं जा सकता; ऐप दोबारा इंस्टॉल करने पर, या "इस्तेमाल की गिनती शेयर करें" बंद करके फिर चालू करने पर नया कोड बनता है।</p>
 <ul>
@@ -320,6 +432,16 @@
   <li><strong>पहले से भेजा गया डेटा</strong>: सर्वर का डेटा किसी व्यक्ति से जोड़ा नहीं जा सकता, इसलिए हम किसी एक व्यक्ति का डेटा ढूँढकर नहीं मिटा सकते। दो साल पूरे होने पर यह अपने आप मिट जाता है।</li>
   <li><strong>इस्तेमाल</strong>: सिर्फ़ HearingFriend को बेहतर बनाने के लिए। इसे बेचा नहीं जाता, विज्ञापन देने वालों को नहीं दिया जाता और ट्रैकिंग के लिए इस्तेमाल नहीं किया जाता।</li>
   <li><strong>App Store की श्रेणियाँ</strong>: रैंडम कोड "डिवाइस ID" है, इस्तेमाल की गिनती और समय "प्रोडक्ट इंटरैक्शन" है, और आवाज़ सुनने या डाउनलोड के विफल होने की गिनती "अन्य डायग्नोस्टिक डेटा" है। इनमें से कोई भी आपकी पहचान से नहीं जोड़ा जाता और ट्रैकिंग के लिए इस्तेमाल नहीं होता; यह सिर्फ़ विश्लेषण के लिए है।</li>
+</ul>
+<h2>सुझाव (हिन्दी, Android संस्करण 1.4 और iPhone संस्करण 1.12 से)</h2>
+<p>सुझाव तभी भेजा जाता है जब आप ऐप की सुझाव विंडो में "सुझाव भेजें" या "पसंद है" दबाते हैं। वरना कुछ नहीं भेजा जाता। अगर आप सुझाव बोलकर देते हैं, तो आवाज़ फ़ोन पर ही टेक्स्ट में बदली जाती है और सिर्फ़ टेक्स्ट भेजा जाता है; आवाज़ कभी अपलोड नहीं होती।</p>
+<p>क्या भेजा जाता है: आपका सुझाव (ज़्यादा से ज़्यादा 1000 अक्षर), आपने "पसंद है" दबाया या नहीं, बोलकर दिया या नहीं, विंडो कहाँ से खुली, और ऐप का संस्करण, Android या iPhone, देश या क्षेत्र, ऐप की भाषा, पहचान की भाषा, और सिर्फ़ उस सुझाव का एक रैंडम कोड। फ़ोन का मॉडल, नाम, जगह, कैप्शन, इतिहास या इस्तेमाल के आँकड़ों का कोड शामिल नहीं होता। कृपया सुझाव में अपना नाम, फ़ोन नंबर या दूसरी निजी जानकारी न लिखें; जो भी लिखेंगे, वह भेजा जाएगा।</p>
+<ul>
+  <li><strong>कहाँ रखा जाता है</strong>: इस्तेमाल के आँकड़ों वाले उसी Supabase डेटाबेस सर्वर पर, जो टोक्यो, जापान में है। सुझाव के साथ IP पता नहीं रखा जाता।</li>
+  <li><strong>Google का AI टाइपिंग ग़लतियाँ ठीक करता है</strong>: सर्वर सिर्फ़ सुझाव का टेक्स्ट Google के Gemini API को भेजता है, ताकि ग़लतियाँ और विराम चिह्न ठीक हों। यूरोपीय आर्थिक क्षेत्र, स्विट्ज़रलैंड और ब्रिटेन के बाहर पहले Gemini API का मुफ़्त कोटा आज़माया जाता है; Google की शर्तों के अनुसार मुफ़्त कोटा में भेजा गया टेक्स्ट Google अपने उत्पाद बेहतर करने में इस्तेमाल कर सकता है और लोग उसे पढ़ सकते हैं। यूरोपीय आर्थिक क्षेत्र, स्विट्ज़रलैंड, ब्रिटेन में या देश पता न होने पर सिर्फ़ पेड सेवा इस्तेमाल होती है, और शर्तों के अनुसार वह टेक्स्ट उत्पाद बेहतर करने में इस्तेमाल नहीं होता।</li>
+  <li><strong>डेवलपर को भेजना</strong>: मूल और ठीक किया गया टेक्स्ट, ऊपर की जानकारी के साथ, ईमेल सेवा Resend से डेवलपर को भेजा जाता है।</li>
+  <li><strong>कितने समय तक</strong>: सर्वर पर ज़्यादा से ज़्यादा दो साल, फिर अपने-आप मिट जाता है। भेजा हुआ सुझाव मिटवाने के लिए <a href="mailto:mrjc0509@gmail.com">mrjc0509@gmail.com</a> पर लिखें कि लगभग कब भेजा था और उसमें क्या लिखा था; मिलने पर हम उसे मिटा देंगे।</li>
+  <li><strong>इस्तेमाल</strong>: सिर्फ़ HearingFriend को बेहतर बनाने के लिए। न बेचा जाता है, न विज्ञापन देने वालों को दिया जाता है, न ट्रैकिंग में इस्तेमाल होता है।</li>
 </ul>
 </section>
 
