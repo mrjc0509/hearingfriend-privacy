@@ -35,7 +35,7 @@
 <ul>
   <li><strong>語音</strong>：麥克風收到的聲音即時在手機上辨識成文字，聲音本身不會被儲存、也不會上傳。使用下載到手機的 App 離線模型時，辨識全程離線。iPhone 版也會用蘋果手機內建的語音辨識：1.5 版起在 iOS 26 以上預設使用「iPhone 內建辨識」；iOS 17、18 則在離線模型還沒下載好、或您選擇時使用。兩者都只在手機內辨識，聲音不會傳給蘋果。</li>
   <li><strong>對話紀錄</strong>：辨識出的字幕文字保存在手機本機，保留 30 天後自動刪除；您也可以隨時在 App 內逐句刪除。</li>
-  <li><strong>聲紋</strong>（選用功能）：若您啟用「字幕差異化」，App 會將您唸的 3 句話轉成聲音特徵數值（不保存錄音本身），只存在手機本機，用於分辨字幕是不是您自己說的話；可隨時在 App 內刪除。</li>
+  <li><strong>聲紋</strong>（選用功能）：若您啟用「標出我說的話」，App 會將您唸的 3 句話轉成聲音特徵數值（不保存錄音本身），只存在手機本機，用於分辨字幕是不是您自己說的話；可隨時在 App 內刪除。</li>
   <li><strong>常用詞與改字紀錄</strong>：您新增的詞彙與修正，只存在手機本機。</li>
 </ul>
 <p>Android 版已停用雲端備份與裝置轉移備份，上述資料不會被備份到 Google 雲端。iPhone 版的上述資料放在 App 自己的儲存空間，並已設定不進入 iCloud 與電腦備份。</p>
@@ -108,7 +108,7 @@
 <ul>
   <li><strong>Audio</strong>: sound from the microphone is transcribed on the device in real time. The audio itself is never stored or uploaded. With the app’s offline models, recognition runs fully offline. On iPhone the app also uses Apple’s built-in speech recognition: from version 1.5 on iOS 26 and later it is the default (“iPhone speech recognition”); on iOS 17 and 18 it is used before the offline model is downloaded or when you choose it. Both run on the device only, so your audio is never sent to Apple.</li>
   <li><strong>Conversation history</strong>: caption text is stored locally, kept for 30 days and then deleted automatically; you can also delete any line in the app at any time.</li>
-  <li><strong>Voiceprint</strong> (optional): if you enable “Caption differentiation”, the app converts three spoken sentences into numeric voice features (the recordings themselves are not kept), stored locally and used only to tell your own speech apart. You can delete it in the app at any time.</li>
+  <li><strong>Voiceprint</strong> (optional): if you enable “Mark what I say”, the app converts three spoken sentences into numeric voice features (the recordings themselves are not kept), stored locally and used only to tell your own speech apart. You can delete it in the app at any time.</li>
   <li><strong>My words and corrections</strong>: stored locally only.</li>
 </ul>
 <p>On Android, cloud backup and device-to-device transfer are disabled, so none of the above is backed up to Google servers. On iPhone, the data above is kept in the app’s own storage and excluded from iCloud and computer backups.</p>
@@ -212,8 +212,8 @@
   <li><strong>Nasıl kapatılır</strong>: uygulamada “Ayarlar › Uygulama hakkında” bölümünden “Kullanım sayılarını paylaş” seçeneğini istediğiniz zaman kapatabilirsiniz. Bundan sonra hiçbir şey gönderilmez; telefonunuzdaki gönderilmemiş veriler ve rastgele kod silinir.</li>
   <li><strong>Önceden gönderilmiş veriler</strong>: sunucudaki veriler hiç kimseyle ilişkilendirilemez, bu nedenle tek bir kişinin verilerini ayırıp silemeyiz. İki yıl sonra otomatik olarak silinir.</li>
   <li><strong>Kullanım amacı</strong>: yalnızca HearingFriend’i geliştirmek. Satılmaz, reklamverenlere verilmez ve izleme için kullanılmaz.</li>
-  <li><strong>App Store kategorileri</strong>: rastgele kod “Aygıt Kimliği”, kullanım sayıları ve süreleri “Ürün Etkileşimi”, dinleme ve indirme hatalarının sayıları “Diğer Tanılama Verileri” kapsamındadır. Hiçbiri kimliğinizle ilişkilendirilmez ve izleme için kullanılmaz; yalnızca analiz için kullanılır.</li>
-  <li><strong>Google Play Veri güvenliği kategorileri</strong>: rastgele kod “Cihaz kimliği veya diğer kimlikler”, kullanım sayıları ve süreleri “Uygulama etkileşimleri”, dinleme ve indirme hatalarının sayıları “Teşhis” kapsamındadır. Üçü de toplanır, üçüncü taraflarla paylaşılmaz ve isteğe bağlıdır; tek amaçları “Analiz”dir.</li>
+  <li><strong>App Store kategorileri</strong>: rastgele kod “Aygıt Kimliği”, kullanım sayıları ve süreleri “Ürün Etkileşimi”, dinleme ve indirme hatalarının sayıları “Diğer Tanı Verileri” kapsamındadır. Hiçbiri kimliğinizle ilişkilendirilmez ve izleme için kullanılmaz; yalnızca analiz için kullanılır.</li>
+  <li><strong>Google Play Veri güvenliği kategorileri</strong>: rastgele kod “Cihaz veya diğer kimlikler”, kullanım sayıları ve süreleri “Uygulama işlemleri”, dinleme ve indirme hatalarının sayıları “Teşhisler” kapsamındadır. Üçü de toplanır, üçüncü taraflarla paylaşılmaz ve isteğe bağlıdır; tek amaçları “Analiz”dir.</li>
 </ul>
 
 <h2>İnternet ne için kullanılır</h2>
@@ -286,8 +286,8 @@
   <li><strong>Cách tắt</strong>: trong “Cài đặt › Giới thiệu ứng dụng” của ứng dụng, bạn có thể tắt “Chia sẻ số lần sử dụng” bất cứ lúc nào. Sau đó không có gì được gửi nữa, và dữ liệu chưa gửi cùng mã ngẫu nhiên trên điện thoại sẽ bị xóa.</li>
   <li><strong>Dữ liệu đã gửi</strong>: dữ liệu trên máy chủ không thể liên kết với bất kỳ ai, nên chúng tôi không thể tách riêng dữ liệu của một người để xóa. Dữ liệu tự động bị xóa sau hai năm.</li>
   <li><strong>Mục đích sử dụng</strong>: chỉ để cải thiện HearingFriend. Không bán, không cung cấp cho nhà quảng cáo và không dùng để theo dõi.</li>
-  <li><strong>Danh mục trên App Store</strong>: mã ngẫu nhiên thuộc “ID thiết bị”, số lần và thời gian sử dụng thuộc “Tương tác với sản phẩm”, số lần nghe và tải về không thành công thuộc “Dữ liệu chẩn đoán khác”. Không mục nào được liên kết với danh tính của bạn hay dùng để theo dõi; chỉ dùng cho mục đích phân tích.</li>
-  <li><strong>Danh mục An toàn dữ liệu trên Google Play</strong>: mã ngẫu nhiên thuộc “Mã thiết bị hoặc mã nhận dạng khác”, số lần và thời gian sử dụng thuộc “Lượt tương tác với ứng dụng”, số lần nghe và tải về không thành công thuộc “Thông tin chẩn đoán”. Cả ba đều được thu thập, không chia sẻ với bên thứ ba và là tùy chọn; mục đích duy nhất là “Phân tích”.</li>
+  <li><strong>Danh mục trên App Store</strong>: mã ngẫu nhiên thuộc “ID thiết bị”, số lần và thời gian sử dụng thuộc “Tương tác sản phẩm”, số lần nghe và tải về không thành công thuộc “Dữ liệu chẩn đoán khác”. Không mục nào được liên kết với danh tính của bạn hay dùng để theo dõi; chỉ dùng cho mục đích phân tích.</li>
+  <li><strong>Danh mục An toàn dữ liệu trên Google Play</strong>: mã ngẫu nhiên thuộc “Mã nhận dạng thiết bị hoặc mã nhận dạng khác”, số lần và thời gian sử dụng thuộc “Tương tác với ứng dụng”, số lần nghe và tải về không thành công thuộc “Chẩn đoán”. Cả ba đều được thu thập, không chia sẻ với bên thứ ba và là tùy chọn; mục đích duy nhất là “Phân tích”.</li>
 </ul>
 
 <h2>Mạng được dùng để làm gì</h2>
@@ -344,8 +344,8 @@
   <li><strong>Hoelang het wordt bewaard</strong>: maximaal twee jaar op de server, daarna automatisch verwijderd.</li>
   <li><strong>Verstuurde feedback verwijderen</strong>: feedback kan niet aan u worden gekoppeld, dus wij kunnen die van u niet zelf terugvinden. U kunt een e-mail sturen naar het adres hieronder, met ongeveer wanneer u de feedback hebt verstuurd en wat erin stond; als wij die vinden, verwijderen wij die.</li>
   <li><strong>Gebruik</strong>: alleen om HearingFriend te verbeteren. Feedback wordt niet verkocht, niet aan adverteerders gegeven en niet gebruikt voor tracking.</li>
-  <li><strong>Categorie in de App Store</strong>: feedback is “Andere gebruikersinhoud”. Die wordt niet aan uw identiteit gekoppeld en niet gebruikt voor tracking; alleen voor analyse.</li>
-  <li><strong>Categorie bij Gegevensveiligheid in Google Play</strong>: feedback is “Andere door gebruikers gegenereerde content”. Die wordt verzameld, niet gedeeld met derden en is optioneel; het enige doel is “Analyse”.</li>
+  <li><strong>Categorie in de App Store</strong>: feedback is “Overige gebruikerscontent”. Die wordt niet aan uw identiteit gekoppeld en niet gebruikt voor tracking; alleen voor analyse.</li>
+  <li><strong>Categorie bij Gegevensveiligheid in Google Play</strong>: feedback is “Andere content van websitegebruikers”. Die wordt verzameld, niet gedeeld met derden en is optioneel; het enige doel is “Analyse”.</li>
 </ul>
 <p>In eerdere versies (Android 1.3.1 en iPhone 1.11 en ouder) opent “Verstuur feedback” uw e-mailapp, met de appversie, het telefoonmodel en de systeemversie al ingevuld; u kunt die vóór het versturen weghalen, en wij gebruiken ze alleen om u te antwoorden.</p>
 
@@ -360,7 +360,7 @@
   <li><strong>Uitzetten</strong>: in de app kunt u bij “Instellingen › Over deze app” op elk moment “Gebruikscijfers delen” uitzetten. Daarna wordt er niets meer verstuurd, en worden de niet-verstuurde gegevens en de willekeurige code op uw telefoon verwijderd.</li>
   <li><strong>Gegevens die al zijn verstuurd</strong>: gegevens op de server kunnen niet aan een persoon worden gekoppeld, dus wij kunnen niet de gegevens van één persoon eruit halen om ze te verwijderen. Ze worden na twee jaar automatisch verwijderd.</li>
   <li><strong>Gebruik</strong>: alleen om HearingFriend te verbeteren. De gegevens worden niet verkocht, niet aan adverteerders gegeven en niet gebruikt voor tracking.</li>
-  <li><strong>Categorieën in de App Store</strong>: de willekeurige code is “Apparaat-ID”, aantallen en tijden van gebruik zijn “Productinteractie”, en het aantal keren dat luisteren of downloaden mislukte is “Andere diagnostische gegevens”. Geen hiervan wordt aan uw identiteit gekoppeld of gebruikt voor tracking; ze worden alleen gebruikt voor analyse.</li>
+  <li><strong>Categorieën in de App Store</strong>: de willekeurige code is “Apparaat-ID”, aantallen en tijden van gebruik zijn “Product-interactie”, en het aantal keren dat luisteren of downloaden mislukte is “Overige diagnostische gegevens”. Geen hiervan wordt aan uw identiteit gekoppeld of gebruikt voor tracking; ze worden alleen gebruikt voor analyse.</li>
   <li><strong>Categorieën bij Gegevensveiligheid in Google Play</strong>: de willekeurige code is “Apparaat- of andere ID’s”, aantallen en tijden van gebruik zijn “App-interacties”, en het aantal keren dat luisteren of downloaden mislukte is “Diagnostische gegevens”. Alle drie worden verzameld, niet gedeeld met derden en zijn optioneel; het enige doel is “Analyse”.</li>
 </ul>
 
@@ -418,8 +418,8 @@
   <li><strong>Jak długo są przechowywane</strong>: do dwóch lat na serwerze, potem są automatycznie usuwane.</li>
   <li><strong>Usuwanie wysłanej opinii</strong>: opinii nie da się powiązać z Tobą, więc nie możemy sami znaleźć Twojej. Możesz napisać na adres e‑mail podany poniżej, podając przybliżony czas wysłania i treść; jeśli ją znajdziemy, usuniemy ją.</li>
   <li><strong>Cel</strong>: tylko ulepszanie HearingFriend. Opinie nie są sprzedawane, przekazywane reklamodawcom ani używane do śledzenia.</li>
-  <li><strong>Kategoria w App Store</strong>: opinia to „Inne treści użytkownika”. Nie jest powiązana z Twoją tożsamością ani używana do śledzenia; służy tylko do analizy.</li>
-  <li><strong>Kategoria w sekcji Bezpieczeństwo danych w Google Play</strong>: opinia to „Inne treści wygenerowane przez użytkowników”. Jest zbierana, nie jest udostępniana innym firmom i jest opcjonalna; jedyny cel to „Analityka”.</li>
+  <li><strong>Kategoria w App Store</strong>: opinia to „Inne dane użytkownika”. Nie jest powiązana z Twoją tożsamością ani używana do śledzenia; służy tylko do analizy.</li>
+  <li><strong>Kategoria w sekcji Bezpieczeństwo danych w Google Play</strong>: opinia to „Inne treści użytkowników”. Jest zbierana, nie jest udostępniana innym firmom i jest opcjonalna; jedyny cel to „Analityka”.</li>
 </ul>
 <p>We wcześniejszych wersjach (Android 1.3.1 i iPhone 1.11 oraz starsze) „Wyślij opinię” otwiera aplikację pocztową z wpisaną już wersją aplikacji, modelem telefonu i wersją systemu; można je usunąć przed wysłaniem, a my używamy ich tylko do odpowiedzi.</p>
 
@@ -434,8 +434,8 @@
   <li><strong>Jak to wyłączyć</strong>: w aplikacji, w „Ustawienia › O aplikacji”, można w każdej chwili wyłączyć „Udostępniaj statystyki użycia”. Potem nic więcej nie jest wysyłane, a niewysłane dane i losowy kod na telefonie są usuwane.</li>
   <li><strong>Dane już wysłane</strong>: danych na serwerze nie da się powiązać z żadną osobą, więc nie możemy wybrać i usunąć danych jednej osoby. Są automatycznie usuwane po dwóch latach.</li>
   <li><strong>Cel</strong>: tylko ulepszanie HearingFriend. Dane nie są sprzedawane, przekazywane reklamodawcom ani używane do śledzenia.</li>
-  <li><strong>Kategorie w App Store</strong>: losowy kod to „Identyfikator urządzenia”, liczba użyć i czas to „Interakcja z produktem”, a liczba nieudanych prób słuchania i pobierania to „Inne dane diagnostyczne”. Żadne z nich nie są powiązane z Twoją tożsamością ani używane do śledzenia; służą tylko do analizy.</li>
-  <li><strong>Kategorie w sekcji Bezpieczeństwo danych w Google Play</strong>: losowy kod to „Identyfikatory urządzenia lub inne identyfikatory”, liczba użyć i czas to „Interakcje z aplikacją”, a liczba nieudanych prób słuchania i pobierania to „Diagnostyka”. Wszystkie trzy są zbierane, nie są udostępniane innym firmom i są opcjonalne; jedyny cel to „Analityka”.</li>
+  <li><strong>Kategorie w App Store</strong>: losowy kod to „ID urządzenia”, liczba użyć i czas to „Interakcje produktu”, a liczba nieudanych prób słuchania i pobierania to „Inne dane diagnostyki”. Żadne z nich nie są powiązane z Twoją tożsamością ani używane do śledzenia; służą tylko do analizy.</li>
+  <li><strong>Kategorie w sekcji Bezpieczeństwo danych w Google Play</strong>: losowy kod to „Identyfikatory urządzenia i inne”, liczba użyć i czas to „Interakcje z aplikacją”, a liczba nieudanych prób słuchania i pobierania to „Diagnostyka”. Wszystkie trzy są zbierane, nie są udostępniane innym firmom i są opcjonalne; jedyny cel to „Analityka”.</li>
 </ul>
 
 <h2>Do czego używana jest sieć</h2>
@@ -493,7 +493,7 @@
   <li><strong>Удаление отправленного отзыва</strong>: отзыв нельзя связать с вами, поэтому сами мы не можем найти именно ваш. Вы можете написать на адрес внизу страницы, примерно когда он был отправлен и что в нём было; если мы его найдём, то удалим.</li>
   <li><strong>Для чего используется</strong>: только для улучшения HearingFriend. Отзывы не продаются, не передаются рекламодателям и не используются для отслеживания.</li>
   <li><strong>Категория в App Store</strong>: отзыв относится к категории «Другой пользовательский контент». Он не связан с вашей личностью и не используется для отслеживания, а только для аналитики.</li>
-  <li><strong>Категория в разделе «Безопасность данных» Google Play</strong>: отзыв относится к категории «Другой пользовательский контент». Он собирается, не передаётся третьим лицам и необязателен; единственная цель — «Аналитика».</li>
+  <li><strong>Категория в разделе «Безопасность данных» Google Play</strong>: отзыв относится к категории «Другой контент, созданный пользователем». Он собирается, не передаётся третьим лицам и необязателен; единственная цель — «Аналитика».</li>
 </ul>
 <p>В более ранних версиях (Android 1.3.1, iPhone 1.11 и старше) кнопка отзыва открывает вашу почтовую программу, где уже указаны версия приложения, модель телефона и версия системы; перед отправкой их можно удалить, а мы используем их только для ответа вам.</p>
 
@@ -508,8 +508,8 @@
   <li><strong>Как выключить</strong>: в приложении, в разделе «Настройки › О приложении», в любой момент выключите «Делиться статистикой использования». После этого больше ничего не отправляется, а неотправленные данные и случайный код на телефоне удаляются.</li>
   <li><strong>Уже отправленные данные</strong>: данные на сервере нельзя связать с конкретным человеком, поэтому мы не можем выбрать и удалить данные одного человека. Они удаляются автоматически через два года.</li>
   <li><strong>Для чего используется</strong>: только для улучшения HearingFriend. Данные не продаются, не передаются рекламодателям и не используются для отслеживания.</li>
-  <li><strong>Категории в App Store</strong>: случайный код — «Идентификатор устройства», количество и время использования — «Взаимодействие с продуктом», количество сбоев прослушивания и загрузки — «Другие диагностические данные». Ничего из этого не связано с вашей личностью и не используется для отслеживания, а только для аналитики.</li>
-  <li><strong>Категории в разделе «Безопасность данных» Google Play</strong>: случайный код — «Идентификаторы устройства или другие идентификаторы», количество и время использования — «Взаимодействие с приложением», количество сбоев прослушивания и загрузки — «Диагностика». Все три вида данных собираются, не передаются третьим лицам и необязательны; единственная цель — «Аналитика».</li>
+  <li><strong>Категории в App Store</strong>: случайный код — «ID устройства», количество и время использования — «Взаимодействие с продуктом», количество сбоев прослушивания и загрузки — «Другие данные диагностики». Ничего из этого не связано с вашей личностью и не используется для отслеживания, а только для аналитики.</li>
+  <li><strong>Категории в разделе «Безопасность данных» Google Play</strong>: случайный код — «Идентификаторы устройства или другие идентификаторы», количество и время использования — «Действия в приложениях», количество сбоев прослушивания и загрузки — «Диагностика». Все три вида данных собираются, не передаются третьим лицам и необязательны; единственная цель — «Аналитика».</li>
 </ul>
 
 <h2>Для чего нужен интернет</h2>
@@ -566,8 +566,8 @@
   <li><strong>Hur länge de sparas</strong>: högst två år på servern, sedan raderas de automatiskt.</li>
   <li><strong>Radera synpunkter du har skickat</strong>: synpunkter kan inte kopplas till dig, så vi kan inte hitta dina på egen hand. Du kan mejla adressen nedan och berätta ungefär när du skickade dem och vad det stod; om vi hittar dem raderar vi dem.</li>
   <li><strong>Användning</strong>: bara för att förbättra HearingFriend. De säljs inte, lämnas inte till annonsörer och används inte för spårning.</li>
-  <li><strong>Kategori i App Store</strong>: synpunkter är ”Annat användarinnehåll”. De kopplas inte till din identitet och används inte för spårning; de används bara för analys.</li>
-  <li><strong>Kategori för datasäkerhet på Google Play</strong>: synpunkter är ”Annat användargenererat innehåll”. De samlas in, delas inte med tredje part och är valfria; det enda syftet är ”Analys”.</li>
+  <li><strong>Kategori i App Store</strong>: synpunkter är ”Övrigt användarinnehåll”. De kopplas inte till din identitet och används inte för spårning; de används bara för analys.</li>
+  <li><strong>Kategori för datasäkerhet på Google Play</strong>: synpunkter är ”Annat användargenererat innehåll”. De samlas in, delas inte med tredje part och är valfria; det enda syftet är ”Analyser”.</li>
 </ul>
 <p>I tidigare versioner (Android 1.3.1 och iPhone 1.11 och tidigare) öppnar ”Skicka synpunkter” din e-postapp med appversion, telefonmodell och systemversion ifyllda. Du kan ta bort dem innan du skickar, och vi använder dem bara för att svara dig.</p>
 
@@ -582,8 +582,8 @@
   <li><strong>Så stänger du av</strong>: i appens ”Inställningar › Om appen” kan du när som helst stänga av ”Dela användningsstatistik”. Därefter skickas ingenting mer, och de uppgifter som inte har skickats samt den slumpmässiga koden på telefonen raderas.</li>
   <li><strong>Uppgifter som redan har skickats</strong>: uppgifterna på servern kan inte kopplas till någon person, så vi kan inte plocka ut en enskild persons uppgifter för att radera dem. De raderas automatiskt efter två år.</li>
   <li><strong>Användning</strong>: bara för att förbättra HearingFriend. Uppgifterna säljs inte, lämnas inte till annonsörer och används inte för spårning.</li>
-  <li><strong>Kategorier i App Store</strong>: den slumpmässiga koden är ”Enhets-ID”, antal och tider för användningen är ”Produktinteraktion” och antalet misslyckade lyssningar och hämtningar är ”Andra diagnosdata”. Inget av detta kopplas till din identitet eller används för spårning; det används bara för analys.</li>
-  <li><strong>Kategorier för datasäkerhet på Google Play</strong>: den slumpmässiga koden är ”Enhets-id:n eller andra id:n”, antal och tider för användningen är ”Appinteraktioner” och antalet misslyckade lyssningar och hämtningar är ”Diagnostik”. Alla tre samlas in, delas inte med tredje part och är valfria; det enda syftet är ”Analys”.</li>
+  <li><strong>Kategorier i App Store</strong>: den slumpmässiga koden är ”Enhets-ID”, antal och tider för användningen är ”Produktinteraktion” och antalet misslyckade lyssningar och hämtningar är ”Övriga diagnostikdata”. Inget av detta kopplas till din identitet eller används för spårning; det används bara för analys.</li>
+  <li><strong>Kategorier för datasäkerhet på Google Play</strong>: den slumpmässiga koden är ”Enhets-id:n eller andra identifierare”, antal och tider för användningen är ”Interaktioner med appen” och antalet misslyckade lyssningar och hämtningar är ”Diagnostik”. Alla tre samlas in, delas inte med tredje part och är valfria; det enda syftet är ”Analyser”.</li>
 </ul>
 
 <h2>Vad nätverket används till</h2>
@@ -656,8 +656,8 @@
   <li><strong>Sådan slår du det fra</strong>: I appens “Indstillinger › Om appen” kan du til enhver tid slå “Del brugsstatistik” fra. Derefter sendes der ikke mere, og de data, der ikke er sendt, samt den tilfældige kode på telefonen slettes.</li>
   <li><strong>Data, der allerede er sendt</strong>: Data på serveren kan ikke kobles til nogen person, så vi kan ikke finde én persons data frem og slette dem. De slettes automatisk efter to år.</li>
   <li><strong>Brug</strong>: kun til at forbedre HearingFriend. Data sælges ikke, gives ikke til annoncører og bruges ikke til sporing.</li>
-  <li><strong>Kategorier i App Store</strong>: Den tilfældige kode er “Enheds-id”, antal og tider for brugen er “Produktinteraktion”, og antallet af mislykkede lytninger og hentninger er “Andre diagnosticeringsdata”. Intet af det kobles til din identitet eller bruges til sporing; det bruges kun til analyse.</li>
-  <li><strong>Kategorier for datasikkerhed på Google Play</strong>: Den tilfældige kode er “Enheds-id'er eller andre id'er”, antal og tider for brugen er “Appinteraktioner”, og antallet af mislykkede lytninger og hentninger er “Diagnosticering”. Alle tre indsamles, deles ikke med tredjeparter og er valgfri; det eneste formål er “Analyse”.</li>
+  <li><strong>Kategorier i App Store</strong>: Den tilfældige kode er “Enheds-id”, antal og tider for brugen er “Interaktion med produkter”, og antallet af mislykkede lytninger og hentninger er “Andre diagnosticeringsdata”. Intet af det kobles til din identitet eller bruges til sporing; det bruges kun til analyse.</li>
+  <li><strong>Kategorier for datasikkerhed på Google Play</strong>: Den tilfældige kode er “Enheds-id eller andre id'er”, antal og tider for brugen er “Appinteraktioner”, og antallet af mislykkede lytninger og hentninger er “Diagnostik”. Alle tre indsamles, deles ikke med tredjeparter og er valgfri; det eneste formål er “Analyse”.</li>
 </ul>
 
 <h2>Hvad netværket bruges til</h2>
@@ -715,7 +715,7 @@
   <li><strong>حذف ملاحظات سبق إرسالها</strong>: لا يمكن ربط الملاحظات بك، لذلك لا يمكننا العثور على ملاحظاتك من تلقاء أنفسنا. يمكنك مراسلة العنوان أدناه مع ذكر وقت الإرسال التقريبي ومضمون الملاحظات؛ وإذا عثرنا عليها فإننا نحذفها.</li>
   <li><strong>الاستخدام</strong>: لتحسين HearingFriend فقط. لا تُباع ولا تُعطى للمعلنين ولا تُستخدم للتتبّع.</li>
   <li><strong>الفئة في App Store</strong>: الملاحظات هي «محتوى مستخدم آخر». وهي غير مرتبطة بهويتك ولا تُستخدم للتتبّع، بل للتحليلات فقط.</li>
-  <li><strong>الفئة في قسم أمان البيانات على Google Play</strong>: الملاحظات هي «محتوى آخر من إنشاء المستخدمين». يتم جمعها ولا تُشارَك مع جهات خارجية، وهي اختيارية؛ والغرض الوحيد منها هو «الإحصاءات».</li>
+  <li><strong>الفئة في قسم أمان البيانات على Google Play</strong>: الملاحظات هي «أي محتوى آخر من إنشاء المستخدمين». يتم جمعها ولا تُشارَك مع جهات خارجية، وهي اختيارية؛ والغرض الوحيد منها هو «الإحصاءات».</li>
 </ul>
 <p>في الإصدارات السابقة (Android 1.3.1 وiPhone 1.11 والأقدم)، يفتح زر إرسال الملاحظات تطبيق البريد الإلكتروني لديك، مع كتابة إصدار التطبيق وطراز الهاتف وإصدار النظام مسبقًا؛ ويمكنك حذفها قبل الإرسال، ونحن نستخدمها فقط للرد عليك.</p>
 
@@ -730,8 +730,8 @@
   <li><strong>طريقة الإيقاف</strong>: يمكن إيقاف «مشاركة عدد مرات الاستخدام» في أي وقت من «الإعدادات › حول التطبيق». وبعد ذلك لا يُرسل أي شيء، وتُحذف من هاتفك البيانات التي لم تُرسل والرمز العشوائي.</li>
   <li><strong>البيانات المرسلة سابقًا</strong>: لا يمكن ربط البيانات على الخادم بأي شخص، لذلك لا يمكننا تحديد بيانات شخص معين لحذفها. وهي تُحذف تلقائيًا بعد سنتين.</li>
   <li><strong>الاستخدام</strong>: لتحسين HearingFriend فقط. لا تُباع ولا تُعطى للمعلنين ولا تُستخدم للتتبّع.</li>
-  <li><strong>الفئات في App Store</strong>: الرمز العشوائي هو «معرّف الجهاز»، وعدد مرات الاستخدام وأوقاته «التفاعل مع المنتج»، وعدد مرات تعذر الاستماع والتنزيل «بيانات تشخيصية أخرى». ولا يرتبط أي منها بهويتك ولا يُستخدم للتتبّع، بل للتحليلات فقط.</li>
-  <li><strong>الفئات في قسم أمان البيانات على Google Play</strong>: الرمز العشوائي هو «معرّفات الجهاز أو المعرّفات الأخرى»، وعدد مرات الاستخدام وأوقاته «التفاعلات مع التطبيق»، وعدد مرات تعذر الاستماع والتنزيل «بيانات التشخيص». يتم جمع الأنواع الثلاثة ولا تُشارَك مع جهات خارجية، وهي اختيارية؛ والغرض الوحيد منها هو «الإحصاءات».</li>
+  <li><strong>الفئات في App Store</strong>: الرمز العشوائي هو «معرف الجهاز»، وعدد مرات الاستخدام وأوقاته «تفاعل المنتج»، وعدد مرات تعذر الاستماع والتنزيل «بيانات تشخيص أخرى». ولا يرتبط أي منها بهويتك ولا يُستخدم للتتبّع، بل للتحليلات فقط.</li>
+  <li><strong>الفئات في قسم أمان البيانات على Google Play</strong>: الرمز العشوائي هو «الجهاز أو أرقام التعريف الأخرى»، وعدد مرات الاستخدام وأوقاته «تفاعلات المستخدمين مع التطبيق»، وعدد مرات تعذر الاستماع والتنزيل «بيانات التشخيص». يتم جمع الأنواع الثلاثة ولا تُشارَك مع جهات خارجية، وهي اختيارية؛ والغرض الوحيد منها هو «الإحصاءات».</li>
 </ul>
 
 <h2>فيمَ يُستخدم الإنترنت</h2>
